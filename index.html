@@ -1,22 +1,1818 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f6f3eb"><meta name="description" content="Eine persönliche Sammlung von Lieblingsrezepten, Ideen und Küchen-Notizen.">
-<title>Gutes aus der Küche | Rezeptsammlung</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#f6f3eb;--ink:#252c25;--muted:#73796e;--green:#425b46;--orange:#d77c4a;--line:#e4e0d6;--white:#fffefa;--shadow:0 12px 35px rgba(37,44,37,.07)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit}.topbar{position:sticky;top:0;z-index:20;background:rgba(246,243,235,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topbar-inner{max-width:1180px;margin:auto;padding:15px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:"Playfair Display",serif;font-weight:700;font-size:21px;text-decoration:none}.brand-mark{color:var(--orange)}.top-nav{display:flex;gap:19px;overflow:auto;white-space:nowrap;scrollbar-width:none}.nav-link{text-decoration:none;color:var(--muted);font-size:12px;font-weight:700}.nav-link:hover{color:var(--green)}.hero{max-width:1180px;margin:auto;padding:76px 28px 42px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;color:var(--orange)}h1,h2,h3,p{margin-top:0}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-2.3px;margin:14px 0 18px}.hero h1 em{font-weight:500;color:var(--green)}.hero-copy{color:var(--muted);font-size:16px;line-height:1.75;max-width:510px}.hero-stats{display:flex;gap:30px;margin-top:30px}.stat strong{display:block;font-family:"Playfair Display",serif;font-size:27px;color:var(--green)}.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.hero-art{min-height:290px;position:relative;display:grid;place-items:center}.hero-plate{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fdfcf6 0 43%,#e8e1d2 44% 48%,#fffdf7 49% 62%,#d9d2c3 63% 65%,transparent 66%);box-shadow:0 25px 55px #393d2d20;display:grid;place-items:center;font-size:110px;transform:rotate(-9deg)}.floating-note{position:absolute;background:var(--white);padding:13px 17px;border-radius:14px;box-shadow:var(--shadow);font-size:12px;font-weight:700}.note-one{top:22px;right:5px;transform:rotate(5deg)}.note-two{bottom:22px;left:2px;transform:rotate(-5deg)}.controls-wrap{max-width:1180px;margin:auto;padding:10px 28px 28px}.controls{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;gap:12px;align-items:center;box-shadow:var(--shadow)}.search-box{flex:1;position:relative}.search-box span{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--muted)}input,select{width:100%;border:1px solid var(--line);border-radius:11px;background:#fffefa;padding:13px 14px;font:inherit;color:var(--ink);outline:none}input{padding-left:42px}input:focus,select:focus{border-color:var(--green)}.results-count{font-size:12px;color:var(--muted);white-space:nowrap;padding:0 8px}.main{max-width:1180px;margin:auto;padding:10px 28px 90px}.category-section{margin:32px 0 62px;scroll-margin-top:100px}.section-heading{display:flex;align-items:end;gap:14px;margin-bottom:23px;border-bottom:1px solid var(--line);padding-bottom:14px}.section-heading .eyebrow{margin-bottom:7px}.section-heading h2{font-family:"Playfair Display",serif;font-size:35px;letter-spacing:-.8px;margin:0}.section-count{font-size:11px;color:var(--muted);margin:0 0 6px auto}.subcategory{font-family:"Playfair Display",serif;font-size:22px;margin:28px 0 15px}.recipe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.recipe-card{background:var(--white);border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 5px 18px #252c2509;transition:.2s;display:flex;flex-direction:column;min-width:0}.recipe-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.recipe-image{height:185px;position:relative;background:linear-gradient(135deg,#e9e4d7,#dce5d8);overflow:hidden}.recipe-image img{width:100%;height:100%;object-fit:cover;display:block}.category-tag{position:absolute;left:12px;top:12px;background:#fffefaed;padding:6px 9px;border-radius:30px;font-size:9px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--green)}.image-placeholder{height:100%;display:grid;place-content:center;text-align:center;color:var(--green)}.image-placeholder span{font-size:42px}.image-placeholder small{font-size:10px;letter-spacing:.1em;text-transform:uppercase}.recipe-content{padding:17px 18px 18px;display:flex;flex-direction:column;flex:1}.recipe-content h3{font-family:"Playfair Display",serif;font-size:20px;line-height:1.2;margin:0 0 12px}.recipe-notes{padding-left:17px;margin:0 0 15px;color:var(--muted);font-size:12px;line-height:1.6}.recipe-link{display:inline-flex;align-items:center;gap:8px;margin-top:auto;text-decoration:none;color:var(--green);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}.recipe-link.muted{color:#92968c}.empty-state{display:none;text-align:center;padding:55px 20px;color:var(--muted)}.empty-state strong{display:block;font-family:"Playfair Display",serif;font-size:25px;color:var(--ink);margin-bottom:8px}.hidden{display:none!important}.footer{background:#26362b;color:#e9eee6;padding:35px 28px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center}.footer p{font-size:12px;color:#c1cbbf;margin:5px 0 0}.footer strong{font-family:"Playfair Display",serif;font-size:20px}.back-top{color:#e9eee6;text-decoration:none;font-size:12px}
-@media(max-width:850px){.topbar-inner{align-items:flex-start;flex-direction:column;gap:12px}.top-nav{width:100%}.hero{grid-template-columns:1fr;padding-top:55px}.hero-art{min-height:220px}.hero-plate{width:230px;font-size:80px}.note-one{right:12%}.note-two{left:10%}.recipe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.topbar-inner{padding:13px 18px}.hero{padding:43px 20px 25px;gap:10px}.hero h1{font-size:49px}.hero-copy{font-size:14px}.hero-stats{gap:20px}.hero-art{min-height:205px}.hero-plate{width:205px}.floating-note{font-size:10px;padding:10px 12px}.controls-wrap{padding:10px 18px 22px}.controls{flex-direction:column;align-items:stretch}.results-count{text-align:right}.main{padding:0 18px 65px}.section-heading h2{font-size:29px}.recipe-grid{grid-template-columns:1fr;gap:14px}.recipe-image{height:205px}.category-section{margin-bottom:45px}.footer-inner{align-items:flex-start;flex-direction:column}}
-</style></head><body>
-<header class="topbar" id="top"><div class="topbar-inner"><a class="brand" href="#top">Gutes aus der Küche<span class="brand-mark">.</span></a><nav class="top-nav" aria-label="Rezeptkategorien"><a class="nav-link" href="#suppen-und-eintöpfe">Suppen &amp; Eintöpfe</a><a class="nav-link" href="#hauptgericht">Hauptgericht</a><a class="nav-link" href="#aufstrich">Aufstrich</a><a class="nav-link" href="#fingerfood">Fingerfood</a><a class="nav-link" href="#salaten">Salaten</a><a class="nav-link" href="#soßen">Soßen</a><a class="nav-link" href="#nachtisch">Nachtisch</a><a class="nav-link" href="#drinks">Drinks</a></nav></div></header>
-<section class="hero"><div><div class="eyebrow">PERSÖNLICHE REZEPTESAMMLUNG</div><h1>Was kochen wir <em>heute?</em></h1><p class="hero-copy">Eine Sammlung guter Ideen für jeden Tag. Lieblingsgerichte, Fundstücke und kleine Küchen-Notizen, alles an einem Ort.</p><div class="hero-stats"><div class="stat"><strong>70</strong><span>Rezeptideen</span></div><div class="stat"><strong>8</strong><span>Kategorien</span></div><div class="stat"><strong>∞</strong><span>Appetit</span></div></div></div><div class="hero-art" aria-hidden="true"><div class="hero-plate">🥗</div><div class="floating-note note-one">Mit Liebe gesammelt</div><div class="floating-note note-two">Gutes Essen. Gute Zeit.</div></div></section>
-<div class="controls-wrap"><div class="controls"><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Rezept oder Zutat suchen …" aria-label="Rezepte durchsuchen"></label><select id="category" aria-label="Kategorie auswählen"><option value="">Alle Kategorien</option><option value="Suppen &amp; Eintöpfe">Suppen &amp; Eintöpfe</option><option value="Hauptgericht">Hauptgericht</option><option value="Aufstrich">Aufstrich</option><option value="Fingerfood">Fingerfood</option><option value="Salaten">Salaten</option><option value="Soßen">Soßen</option><option value="Nachtisch">Nachtisch</option><option value="Drinks">Drinks</option></select><div class="results-count" id="resultsCount">70 Rezepte</div></div></div>
-<main class="main"><section class="category-section" id="suppen-und-eintöpfe"><div class="section-heading"><span class="eyebrow">SAMMLUNG</span><h2>Suppen &amp; Eintöpfe</h2><span class="section-count">8 Rezepte</span></div><div class="recipe-grid"><article class="recipe-card" data-title="borschtsch" data-category="Suppen &amp; Eintöpfe" data-search="borschtsch weniger kartoffeln + 3 tomaten, 2 knoblauchzehen, 1/2 zitrone, 4 lorbeerblätter, tomatenmark, 1 petersilienwurzel(n), oder ½  knollensellerie"><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/244081098181841/bilder/1462918/crop-642x428/borschtsch-borsch.jpg" alt="Borschtsch" loading="lazy"><span class="category-tag">Suppen &amp; Eintöpfe</span></div><div class="recipe-content"><h3>Borschtsch</h3><ul class=recipe-notes><li>weniger Kartoffeln + 3 Tomaten, 2 Knoblauchzehen, 1/2 Zitrone, 4 Lorbeerblätter, Tomatenmark, 1 Petersilienwurzel(n), oder ½  Knollensellerie</li></ul><a class="recipe-link" href="https://www.chefkoch.de/rezepte/244081098181841/Borschtsch-Borsch.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="schwedische sommersuppe" data-category="Suppen &amp; Eintöpfe" data-search="schwedische sommersuppe "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1066811212153175/bilder/1516379/crop-642x428/schwedische-sommersuppe.jpg" alt="Schwedische Sommersuppe" loading="lazy"><span class="category-tag">Suppen &amp; Eintöpfe</span></div><div class="recipe-content"><h3>Schwedische Sommersuppe</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1066811212153175/Schwedische-Sommersuppe.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="kürbissuppe mit ingwer und kokosmilch" data-category="Suppen &amp; Eintöpfe" data-search="kürbissuppe mit ingwer und kokosmilch "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/259781101566295/bilder/1518870/crop-642x428/kuerbissuppe-mit-ingwer-und-kokosmilch.jpg" alt="Kürbissuppe mit Ingwer und Kokosmilch" loading="lazy"><span class="category-tag">Suppen &amp; Eintöpfe</span></div><div class="recipe-content"><h3>Kürbissuppe mit Ingwer und Kokosmilch</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/259781101566295/Kuerbissuppe-mit-Ingwer-und-Kokosmilch.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="käse-lauch-suppe mit champignons" data-category="Suppen &amp; Eintöpfe" data-search="käse-lauch-suppe mit champignons "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/106321044787522/bilder/669773/crop-642x428/kaesesuppe.jpg" alt="Käse-Lauch-Suppe mit Champignons" loading="lazy"><span class="category-tag">Suppen &amp; Eintöpfe</span></div><div class="recipe-content"><h3>Käse-Lauch-Suppe mit Champignons</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/106321044787522/Kaesesuppe.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="italienische minestrone" data-category="Suppen &amp; Eintöpfe" data-search="italienische minestrone "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/982331203688547/bilder/1039390/crop-642x428/italienische-minestrone.jpg" alt="Italienische Minestrone" loading="lazy"><span class="category-tag">Suppen &amp; Eintöpfe</span></div><div class="recipe-content"><h3>Italienische Minestrone</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/982331203688547/Italienische-Minestrone.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="karibischer süßkartoffel-kokos-eintopf" data-category="Suppen &amp; Eintöpfe" data-search="karibischer süßkartoffel-kokos-eintopf gewürzmischung: vollrohrzucker, kalahari wüstensalz, mango, kurkuma, rosmarin, kreuzkümmel, zitronenschalen, basilikum, chili, fenchel"><div class="recipe-image"><img src="https://img.hellofresh.com/w_384,q_auto,f_auto,c_limit,fl_lossy/hellofresh_s3/5f994c68334c8e3ebd476de0/step-baa83e37.jpg" alt="Karibischer Süßkartoffel-Kokos-Eintopf" loading="lazy"><span class="category-tag">Suppen &amp; Eintöpfe</span></div><div class="recipe-content"><h3>Karibischer Süßkartoffel-Kokos-Eintopf</h3><ul class=recipe-notes><li>Gewürzmischung: Vollrohrzucker, Kalahari Wüstensalz, Mango, Kurkuma, Rosmarin, Kreuzkümmel, Zitronenschalen, Basilikum, Chili, Fenchel</li></ul><a class="recipe-link" href="https://www.hellofresh.de/recipes/karibischer-suszkartoffel-kokos-eintopf-5f994c68334c8e3ebd476de0" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="laksa! scharfe hähnchen-glasnudel-suppe" data-category="Suppen &amp; Eintöpfe" data-search="laksa! scharfe hähnchen-glasnudel-suppe "><div class="recipe-image"><img src="https://img.hellofresh.com/w_384,q_auto,f_auto,c_limit,fl_lossy/hellofresh_s3/5fa27cc688918b3f58259e57/step-3e54b50f.jpg" alt="Laksa! Scharfe Hähnchen-Glasnudel-Suppe" loading="lazy"><span class="category-tag">Suppen &amp; Eintöpfe</span></div><div class="recipe-content"><h3>Laksa! Scharfe Hähnchen-Glasnudel-Suppe</h3><a class="recipe-link" href="https://www.hellofresh.de/recipes/laksa-scharfe-hahnchen-glasnudel-suppe-5fa27cc688918b3f58259e57" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="kokos-mangold suppe" data-category="Suppen &amp; Eintöpfe" data-search="kokos-mangold suppe "><div class="recipe-image"><img src="https://images.eatsmarter.de/sites/default/files/styles/576x432/public/kokos-mangoldsuppe-37609-1.jpg" alt="Kokos-Mangold Suppe" loading="lazy"><span class="category-tag">Suppen &amp; Eintöpfe</span></div><div class="recipe-content"><h3>Kokos-Mangold Suppe</h3><a class="recipe-link" href="https://eatsmarter.de/rezepte/kokos-mangoldsuppe" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div></section><section class="category-section" id="hauptgericht"><div class="section-heading"><span class="eyebrow">SAMMLUNG</span><h2>Hauptgericht</h2><span class="section-count">41 Rezepte</span></div><h3 class="subcategory">Teig</h3><div class="recipe-grid"><article class="recipe-card" data-title="kaspressknödel" data-category="Hauptgericht" data-search="kaspressknödel "><div class="recipe-image"><img src="https://emmikochteinfach.de/wp-content/uploads/2025/02/Kaspressknoedel-Rezept-4.jpg" alt="Kaspressknödel" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Kaspressknödel</h3><a class="recipe-link" href="https://www.tirol.at/blog/b-essen-und-trinken/so-schmeckt-tirol-kaspressknoedel" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="enchiladas mit rauchiger tomatensoße" data-category="Hauptgericht" data-search="enchiladas mit rauchiger tomatensoße "><div class="recipe-image"><img src="https://img.hellofresh.com/w_384,q_auto,f_auto,c_limit,fl_lossy/hellofresh_s3/600afcf43e13254168534472/step-9d65c8ca.jpg" alt="Enchiladas mit rauchiger Tomatensoße" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Enchiladas mit rauchiger Tomatensoße</h3><a class="recipe-link" href="https://www.hellofresh.at/recipes/enchiladas-mit-rauchiger-tomatensosze-thermomix-600afcf43e13254168534472/" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div><h3 class="subcategory">Kartoffeln</h3><div class="recipe-grid"><article class="recipe-card" data-title="süßkartoffeln im ofen" data-category="Hauptgericht" data-search="süßkartoffeln im ofen "><div class="recipe-image"><img src="https://image.essen-und-trinken.de/11955664/t/SE/v10/w960/r1/-/fjt-07-2005-suesskartoffeln-ofen-haupt-jpg--66842-.jpg" alt="Süßkartoffeln im Ofen" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Süßkartoffeln im Ofen</h3><a class="recipe-link" href="https://www.essen-und-trinken.de/rezepte/35406-rzpt-suesskartoffeln-im-ofen" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="süßkartoffeln mit mozzarella" data-category="Hauptgericht" data-search="süßkartoffeln mit mozzarella "><div class="recipe-image"><img src="https://image.essen-und-trinken.de/11918984/t/js/v8/w960/r1/-/suesskartoffeln-mit-mozzarella-965c1da687440ae06787a57afaf7c9ec-et2013090542-jpg--7151-.jpg" alt="Süßkartoffeln mit Mozzarella" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Süßkartoffeln mit Mozzarella</h3><a class="recipe-link" href="https://www.essen-und-trinken.de/rezepte/58185-rzpt-suesskartoffeln-mit-mozzarella" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="loaded vegetarian baked sweet potato with salsa-dip" data-category="Hauptgericht" data-search="loaded vegetarian baked sweet potato with salsa-dip "><div class="recipe-image"><img src="https://www.skinnytaste.com/wp-content/uploads/2015/03/Loaded-Sweet-Baked-Potato-550x797.jpg" alt="Loaded Vegetarian Baked Sweet Potato with Salsa-Dip" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Loaded Vegetarian Baked Sweet Potato with Salsa-Dip</h3><a class="recipe-link" href="https://www.smarticular.net/salsa-rezept-dip-selber-machen-vorrat-nachos-tortilla-chips-sosse/" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="kartoffel-brokkoli-auflauf" data-category="Hauptgericht" data-search="kartoffel-brokkoli-auflauf "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/2365691375701643/bilder/1344010/crop-960x640/kartoffel-brokkoli-auflauf.jpg" alt="Kartoffel-Brokkoli-Auflauf" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Kartoffel-Brokkoli-Auflauf</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/2365691375701643/Kartoffel-Brokkoli-Auflauf.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div><h3 class="subcategory">Nudeln</h3><div class="recipe-grid"><article class="recipe-card" data-title="mama brandls bolognese" data-category="Hauptgericht" data-search="mama brandls bolognese dosentomaten, rotwein, bolognesegewürz, 1 tl zucker"><div class="recipe-image"><img src="https://res.cloudinary.com/dj3u6cnzh/image/upload/c_fill,w_1440/v1/hausmed/recipe/32feffb626610cab6da34c5cda2e5813.jpg" alt="Mama Brandls Bolognese" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Mama Brandls Bolognese</h3><ul class=recipe-notes><li>Dosentomaten, Rotwein, Bolognesegewürz, 1 TL Zucker</li></ul><a class="recipe-link" href="https://www.chefkoch.de/rezepte/393031127655461/Spaghetti-Bolognese.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="italienischer nudelsalat" data-category="Hauptgericht" data-search="italienischer nudelsalat "><div class="recipe-image"><img src="https://kochkarussell.com/wp-content/uploads/2018/07/Mediterraner-Nudelsalat-mit-Tomaten-Rucola-und-Mozzarella-1.jpg" alt="italienischer Nudelsalat" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>italienischer Nudelsalat</h3><a class="recipe-link" href="https://kochkarussell.com/italienischer-nudelsalat-einfach/" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="nudeln mit lachs und sahne-sauce" data-category="Hauptgericht" data-search="nudeln mit lachs und sahne-sauce "><div class="recipe-image"><img src="https://cdn.recipes.lidl/images-v2/recipes/de-DE/52a19e6a-f850-4726-b0e5-b9f4ab91ed19/16x9_768w_nudeln-mit-lachs-und-sahne-sauce-1774377071.avif" alt="Nudeln mit Lachs und Sahne-Sauce" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Nudeln mit Lachs und Sahne-Sauce</h3><a class="recipe-link" href="https://www.lidl-kochen.de/rezeptwelt/nudeln-mit-lachs-und-sahne-sauce-144484?utm_source=Lidl%20Plus&amp;utm_medium=Home%20Module" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="brokkoli-nudel-auflauf" data-category="Hauptgericht" data-search="brokkoli-nudel-auflauf "><div class="recipe-image"><img src="https://images.lecker.de/brokkoli-nudel-auflauf,id=65d367f9,b=lecker,w=1200,rm=sk.webp" alt="Brokkoli-Nudel-Auflauf" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Brokkoli-Nudel-Auflauf</h3><a class="recipe-link" href="https://www.lecker.de/brokkoli-nudel-auflauf-34924.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="one pot nudeln mit zweierlei tomaten und oliven" data-category="Hauptgericht" data-search="one pot nudeln mit zweierlei tomaten und oliven "><div class="recipe-image"><img src="https://cdn.recipes.lidl/images-v2/recipes/de-DE/dbee9274-5104-44b1-a8d6-e28362cbec9a/16x9_768w_one-pot-nudeln-mit-zweierlei-tomaten-und-oliven-1774377076.avif" alt="One Pot Nudeln mit zweierlei Tomaten und Oliven" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>One Pot Nudeln mit zweierlei Tomaten und Oliven</h3><a class="recipe-link" href="https://www.lidl-kochen.de/rezeptwelt/one-pot-nudeln-mit-zweierlei-tomaten-und-oliven-146720?utm_source=Lidl%20Plus&amp;utm_medium=Home%20Module" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="schupfnudelpfanne" data-category="Hauptgericht" data-search="schupfnudelpfanne "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/3852431586707065/bilder/1444688/crop-960x640/schupfnudelpfanne.jpg" alt="Schupfnudelpfanne" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Schupfnudelpfanne</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/3852431586707065/Schupfnudelpfanne.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="asiapfanne" data-category="Hauptgericht" data-search="asiapfanne "><div class="recipe-image"><img src="https://ais.kochbar.de/kbrezept/506465_856926/24-05goci/600x450/2248/asiapfanne-rezept.jpg" alt="Asiapfanne" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Asiapfanne</h3><a class="recipe-link" href="https://www.gutekueche.at/asiapfanne-rezept-30636" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="asiatische bratnudeln" data-category="Hauptgericht" data-search="asiatische bratnudeln "><div class="recipe-image"><img src="https://image.essen-und-trinken.de/12181780/t/wF/v3/w960/r1/-/eut102020146-bratnudeln-jpg--67644-.jpg" alt="Asiatische Bratnudeln" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Asiatische Bratnudeln</h3><a class="recipe-link" href="https://www.essen-und-trinken.de/rezepte/91689-rzpt-bratnudeln" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="gebratene asia-nudeln" data-category="Hauptgericht" data-search="gebratene asia-nudeln "><div class="recipe-image"><img src="https://www.tastybits.de/wp-content/uploads/2021/03/gebratene-asia-nudeln-1170x780.jpg" alt="Gebratene Asia-Nudeln" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Gebratene Asia-Nudeln</h3><a class="recipe-link" href="https://www.tastybits.de/rezepte/pasta-nudeln/gebratene-asia-nudeln/#rezept" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="nudeln mit thunfisch, kapern und sardellen" data-category="Hauptgericht" data-search="nudeln mit thunfisch, kapern und sardellen "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1789341289229348/bilder/1230213/crop-642x428/tortiglioni-mit-thunfisch-kapern-und-sardellen.jpg" alt="Nudeln mit Thunfisch, Kapern und Sardellen" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Nudeln mit Thunfisch, Kapern und Sardellen</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1789341289229348/Tortiglioni-mit-Thunfisch-Kapern-und-Sardellen.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="kirschtomaten-pasta auf kaper(n)fahrt" data-category="Hauptgericht" data-search="kirschtomaten-pasta auf kaper(n)fahrt "><div class="recipe-image"><img src="https://images.lecker.de/kirschtomaten-pasta-auf-kapernfahrt,id=535e6332,b=lecker,w=1200,rm=sk.webp" alt="Kirschtomaten-Pasta auf Kaper(n)fahrt" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Kirschtomaten-Pasta auf Kaper(n)fahrt</h3><a class="recipe-link" href="https://www.lecker.de/kirschtomaten-pasta-auf-kapernfahrt-78486.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="gorgonzola-spinat soße" data-category="Hauptgericht" data-search="gorgonzola-spinat soße "><div class="recipe-image"><img src="https://www.edeka.de/uploads/rezepte/rez_edeka-gorgonzola-spinat-sosse-rezept-e-h.jpg?cwidth=720&amp;cheight=405&amp;x=360&amp;y=202" alt="Gorgonzola-Spinat Soße" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Gorgonzola-Spinat Soße</h3><a class="recipe-link" href="https://www.edeka.de/rezepte/rezept/gorgonzola-spinat-sosse.jsp" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="linsenlasagne" data-category="Hauptgericht" data-search="linsenlasagne "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/817571186296443/bilder/1024310/crop-960x640/linsenlasagne.jpg" alt="Linsenlasagne" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Linsenlasagne</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/817571186296443/Linsenlasagne.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="spinatlasagne" data-category="Hauptgericht" data-search="spinatlasagne "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1231981228220302/bilder/913531/crop-960x640/spinatlasagne.jpg" alt="Spinatlasagne" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Spinatlasagne</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1231981228220302/Spinatlasagne.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div><h3 class="subcategory">Reis</h3><div class="recipe-grid"><article class="recipe-card" data-title="usbekische pilaw" data-category="Hauptgericht" data-search="usbekische pilaw "><div class="recipe-image"><img src="https://assets.ichkoche.at/image/4/30664.jpg?v=0&amp;twic=v1/focus=50px50p/cover=496x384" alt="Usbekische Pilaw" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Usbekische Pilaw</h3><a class="recipe-link" href="https://www.ichkoche.at/usbekische-pilaw-rezept-190636" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="japanische reisbowl mit edamame" data-category="Hauptgericht" data-search="japanische reisbowl mit edamame "><div class="recipe-image"><img src="https://img.hellofresh.com/c_fit,f_auto,fl_lossy,h_1100,q_50,w_2600/hellofresh_s3/image/5f64b2a12b2f1e56ca6c9495-a38f78ab.jpg" alt="Japanische Reisbowl mit Edamame" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Japanische Reisbowl mit Edamame</h3><a class="recipe-link" href="https://www.hellofresh.de/recipes/japanische-reisbowl-mit-edamame-5f5e0704aa02b95e162f37f9" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="protein-packed buddha bowl" data-category="Hauptgericht" data-search="protein-packed buddha bowl "><div class="recipe-image"><img src="https://www.eatingbirdfood.com/wp-content/uploads/2022/04/buddha-bowl-hero-633x950.jpg" alt="Protein-Packed Buddha Bowl" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Protein-Packed Buddha Bowl</h3><a class="recipe-link" href="https://tasty.co/recipe/protein-packed-buddha-bowl" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="pilzrisotto" data-category="Hauptgericht" data-search="pilzrisotto "><div class="recipe-image"><img src="https://www.einfachkochen.de/sites/einfachkochen.de/files/styles/1946_1460/public/2021-08/5-pilz-risotto-quer-4511.jpg" alt="Pilzrisotto" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Pilzrisotto</h3><a class="recipe-link" href="https://www.eatbetter.de/rezepte/pilzrisotto-so-cremig-lecker" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="kürbisrisotto" data-category="Hauptgericht" data-search="kürbisrisotto "><div class="recipe-image"><img src="https://cdn.veggies.de/wp-content/uploads/2019/10/06151441/K%C3%BCrbisrisotto_Aufsicht_2550_vegan_veggies-1920x1280.webp" alt="Kürbisrisotto" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Kürbisrisotto</h3><a class="recipe-link" href="https://www.gaumenfreundin.de/wprm_print/36973" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="linsencurry" data-category="Hauptgericht" data-search="linsencurry "><div class="recipe-image"><img src="https://emmikochteinfach.de/wp-content/uploads/2024/01/Linsencurry-1.webp" alt="Linsencurry" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Linsencurry</h3><a class="recipe-link" href="https://emmikochteinfach.de/linsencurry/" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="linsen kürbis curry" data-category="Hauptgericht" data-search="linsen kürbis curry "><div class="recipe-image"><img src="https://klaraslife.com/wp-content/uploads/2020/10/5G7A0921.jpg" alt="Linsen Kürbis Curry" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Linsen Kürbis Curry</h3><a class="recipe-link" href="https://klaraslife.com/de/linsen-kuerbis-curry/" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="tofu curry" data-category="Hauptgericht" data-search="tofu curry "><div class="recipe-image"><img src="https://www.madamecuisine.de/wp-content/uploads/2023/01/crispy-tofu-curry-featured-360x360.jpg" alt="Tofu Curry" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Tofu Curry</h3><a class="recipe-link" href="https://www.madamecuisine.de/crispy-tofu-curry/#recipe" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div><h3 class="subcategory">Gemüse</h3><div class="recipe-grid"><article class="recipe-card" data-title="halloumi auf ofengemüse" data-category="Hauptgericht" data-search="halloumi auf ofengemüse "><div class="recipe-image"><img src="https://img.hellofresh.com/c_fit,f_auto,fl_lossy,h_1100,q_30,w_2600/hellofresh_s3/image/halloumi-auf-ofengemuse-129578ec.jpg" alt="Halloumi auf Ofengemüse" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Halloumi auf Ofengemüse</h3><a class="recipe-link" href="https://www.hellofresh.de/recipes/halloumi-auf-ofengemuse-594cc4c23131003aeb7acaf2" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="gemüse aus dem backofen -- extra zutaten: pastinak" data-category="Hauptgericht" data-search="gemüse aus dem backofen -- extra zutaten: pastinak "><div class="recipe-image"><img src="https://www.gaumenfreundin.de/wp-content/uploads/2021/07/Gegrilltes-Gemuese-Ofen.jpg" alt="Gemüse aus dem Backofen -- Extra Zutaten: Pastinak" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Gemüse aus dem Backofen -- Extra Zutaten: Pastinak</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/582911157436595/Gemuese-aus-dem-Backofen.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="shakshuka" data-category="Hauptgericht" data-search="shakshuka "><div class="recipe-image"><img src="https://foodgasm.de/wp-content/uploads/2021/12/shakshuka-23.jpg" alt="Shakshuka" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Shakshuka</h3><a class="recipe-link" href="https://foodgasm.de/wprm_print/1236" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div><h3 class="subcategory">Couscous</h3><div class="recipe-grid"><article class="recipe-card" data-title="couscouspfanne mit joghurt-dip" data-category="Hauptgericht" data-search="couscouspfanne mit joghurt-dip "><div class="recipe-image"><img src="https://www.kuechengoetter.de/uploads/media/452x452/03/54283-couscouspfanne-mit-joghurt-dip.webp?v=1-0" alt="Couscouspfanne mit Joghurt-Dip" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Couscouspfanne mit Joghurt-Dip</h3><a class="recipe-link" href="https://www.kuechengoetter.de/rezepte/couscouspfanne-mit-joghurt-dip-58672" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="bunter gemüse-couscous mit joghurt-kräuter-soße" data-category="Hauptgericht" data-search="bunter gemüse-couscous mit joghurt-kräuter-soße "><div class="recipe-image"><img src="https://c.rewe-static.de/34581240/2/34581240.png" alt="Bunter Gemüse-Couscous mit Joghurt-Kräuter-Soße" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Bunter Gemüse-Couscous mit Joghurt-Kräuter-Soße</h3><a class="recipe-link" href="https://www.rewe.de/rezepte/bunter-gemuese-couscous-joghurt-kraeuter/" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="bunte couscous-pfanne" data-category="Hauptgericht" data-search="bunte couscous-pfanne "><div class="recipe-image"><div class="image-placeholder"><span>✳</span><small>Rezeptnotiz</small></div><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Bunte Couscous-Pfanne</h3><a class="recipe-link" href="https://www.hellofresh.de/recipes/bunte-couscous-gemuse-pfanne-5c4f2b6be3f33963411c4522" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div><h3 class="subcategory">Sonstiges Getreide</h3><div class="recipe-grid"><article class="recipe-card" data-title="feta-kichererbsen-curry" data-category="Hauptgericht" data-search="feta-kichererbsen-curry "><div class="recipe-image"><img src="https://images.lecker.de/feta-kichererbsen-curry,id=8cd48531,b=lecker,w=1200,rm=sk.webp" alt="Feta-Kichererbsen-Curry" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Feta-Kichererbsen-Curry</h3><a class="recipe-link" href="https://www.lecker.de/feta-kichererbsen-curry-67055.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="buchweizen - gemüse - pfanne + möhren, kirschtomaten. blattspinat?" data-category="Hauptgericht" data-search="buchweizen - gemüse - pfanne + möhren, kirschtomaten. blattspinat? "><div class="recipe-image"><div class="image-placeholder"><span>✳</span><small>Rezeptnotiz</small></div><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Buchweizen - Gemüse - Pfanne + Möhren, Kirschtomaten. Blattspinat?</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/474851141283872/Buchweizen-Gemuese-Pfanne.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div><h3 class="subcategory">Fisch</h3><div class="recipe-grid"><article class="recipe-card" data-title="gebackener fisch in alu" data-category="Hauptgericht" data-search="gebackener fisch in alu "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1781431288009009/bilder/623992/crop-642x428/regenbogenforellen-in-butter-mit-lauch-und-moehren.jpg" alt="Gebackener Fisch in Alu" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Gebackener Fisch in Alu</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1781431288009009/Regenbogenforellen-in-Butter-mit-Lauch-und-Moehren.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="räucherfisch mit kartoffeln &amp; salat" data-category="Hauptgericht" data-search="räucherfisch mit kartoffeln &amp; salat "><div class="recipe-image"><img src="https://valentinas-kochbuch.de/wp-content/uploads/2021/09/rezept-raeucherforelle-marktsalat.jpg" alt="Räucherfisch mit Kartoffeln &amp; Salat" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Räucherfisch mit Kartoffeln &amp; Salat</h3><a class="recipe-link" href="https://valentinas-kochbuch.de/rezept-von-michael-wickert-raeucherforelle-mit-marktsalat-und-meerrettich/" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div><h3 class="subcategory">Quiche</h3><div class="recipe-grid"><article class="recipe-card" data-title="lachs-quiche" data-category="Hauptgericht" data-search="lachs-quiche "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/130711056199955/bilder/871077/crop-642x428/lachs-quiche.jpg" alt="Lachs-Quiche" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Lachs-Quiche</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/130711056199955/Lachs-Quiche.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="quiche mit spinat und ziegenfrischkäse" data-category="Hauptgericht" data-search="quiche mit spinat und ziegenfrischkäse "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1417921246631343/bilder/428014/crop-642x428/quiche-mit-spinat-und-ziegenfrischkaese.jpg" alt="Quiche mit Spinat und Ziegenfrischkäse" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Quiche mit Spinat und Ziegenfrischkäse</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1417921246631343/Quiche-mit-Spinat-und-Ziegenfrischkaese.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="usbekischer pilaw" data-category="Hauptgericht" data-search="usbekischer pilaw extra gewürze: lorbeerblatt, ingwer, paprikapulver, petersilie/dill."><div class="recipe-image"><img src="https://assets.ichkoche.at/image/4/30664.jpg?v=0&amp;twic=v1/focus=50px50p/cover=992x768" alt="Usbekischer Pilaw" loading="lazy"><span class="category-tag">Hauptgericht</span></div><div class="recipe-content"><h3>Usbekischer Pilaw</h3><ul class=recipe-notes><li>extra Gewürze: Lorbeerblatt, Ingwer, Paprikapulver, Petersilie/Dill.</li></ul><a class="recipe-link" href="https://www.ichkoche.de/usbekische-pilaw-rezept-190636" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div></section><section class="category-section" id="aufstrich"><div class="section-heading"><span class="eyebrow">SAMMLUNG</span><h2>Aufstrich</h2><span class="section-count">3 Rezepte</span></div><div class="recipe-grid"><article class="recipe-card" data-title="bayrischer obazda" data-category="Aufstrich" data-search="bayrischer obazda "><div class="recipe-image"><img src="https://cdn.bbqpit.de/wp-content/uploads/2016/09/Obazda-02.jpg" alt="Bayrischer Obazda" loading="lazy"><span class="category-tag">Aufstrich</span></div><div class="recipe-content"><h3>Bayrischer Obazda</h3><a class="recipe-link" href="https://www.sueddeutsche.de/bayern/rezept-so-geht-der-offizielle-bayerische-obazde-1.3614465" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="bärlauch - schafskäsecreme" data-category="Aufstrich" data-search="bärlauch - schafskäsecreme "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1859851301304100/bilder/344231/crop-960x640/baerlauch-schafskaesecreme.jpg" alt="Bärlauch - Schafskäsecreme" loading="lazy"><span class="category-tag">Aufstrich</span></div><div class="recipe-content"><h3>Bärlauch - Schafskäsecreme</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1859851301304100/Baerlauch-Schafskaesecreme.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="humus" data-category="Aufstrich" data-search="humus "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1220881227513212/bilder/1069672/crop-960x640/hummus-bi-tahina.jpg" alt="Humus" loading="lazy"><span class="category-tag">Aufstrich</span></div><div class="recipe-content"><h3>Humus</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1220881227513212/Hummus-bi-Tahina.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div></section><section class="category-section" id="fingerfood"><div class="section-heading"><span class="eyebrow">SAMMLUNG</span><h2>Fingerfood</h2><span class="section-count">2 Rezepte</span></div><div class="recipe-grid"><article class="recipe-card" data-title="blätterteig - lachs - schnecken" data-category="Fingerfood" data-search="blätterteig - lachs - schnecken "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1284471233769588/bilder/767039/crop-642x428/blaetterteig-lachs-schnecken.jpg" alt="Blätterteig - Lachs - Schnecken" loading="lazy"><span class="category-tag">Fingerfood</span></div><div class="recipe-content"><h3>Blätterteig - Lachs - Schnecken</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1284471233769588/Blaetterteig-Lachs-Schnecken.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="blätterteig-dreiecke mit spinat und feta" data-category="Fingerfood" data-search="blätterteig-dreiecke mit spinat und feta "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1044791209447686/bilder/1551817/crop-642x428/blaetterteig-dreiecke-mit-spinat-und-feta.jpg" alt="Blätterteig-Dreiecke mit Spinat und Feta" loading="lazy"><span class="category-tag">Fingerfood</span></div><div class="recipe-content"><h3>Blätterteig-Dreiecke mit Spinat und Feta</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1044791209447686/Blaetterteig-Dreiecke-mit-Spinat-und-Feta.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div></section><section class="category-section" id="salaten"><div class="section-heading"><span class="eyebrow">SAMMLUNG</span><h2>Salaten</h2><span class="section-count">1 Rezepte</span></div><div class="recipe-grid"><article class="recipe-card" data-title="mamas sauerkraut" data-category="Salaten" data-search="mamas sauerkraut ~1200-1300g ganz weißkohl 1 möhre (10-15cm lang) 1 suppenlöffel salz (steinsalz!) ins glas, wasserflasche drauf mitm teller dazwischen. an den 2-3 tagen jeweils umrühren. prüfen, ob zu sauer."><div class="recipe-image"><div class="image-placeholder"><span>✳</span><small>Rezeptnotiz</small></div><span class="category-tag">Salaten</span></div><div class="recipe-content"><h3>Mamas Sauerkraut</h3><ul class=recipe-notes><li>~1200-1300g ganz Weißkohl</li><li>1 Möhre (10-15cm lang)</li><li>1 Suppenlöffel Salz (Steinsalz!)</li><li>Ins Glas, Wasserflasche drauf mitm Teller dazwischen. An den 2-3 Tagen jeweils umrühren. Prüfen, ob zu sauer.</li></ul><span class="recipe-link muted">Eigene Notiz</span></div></article></div></section><section class="category-section" id="soßen"><div class="section-heading"><span class="eyebrow">SAMMLUNG</span><h2>Soßen</h2><span class="section-count">1 Rezepte</span></div><div class="recipe-grid"><article class="recipe-card" data-title="balsamico-senf-honig-dressing" data-category="Soßen" data-search="balsamico-senf-honig-dressing balsamico, senf, honig und olivenöl kräftig verrühren und mit salz und pfeffer würzen."><div class="recipe-image"><div class="image-placeholder"><span>✳</span><small>Rezeptnotiz</small></div><span class="category-tag">Soßen</span></div><div class="recipe-content"><h3>Balsamico-Senf-Honig-Dressing</h3><ul class=recipe-notes><li>Balsamico, Senf, Honig und Olivenöl kräftig verrühren und mit Salz und Pfeffer würzen.</li></ul><span class="recipe-link muted">Eigene Notiz</span></div></article></div></section><section class="category-section" id="nachtisch"><div class="section-heading"><span class="eyebrow">SAMMLUNG</span><h2>Nachtisch</h2><span class="section-count">13 Rezepte</span></div><div class="recipe-grid"><article class="recipe-card" data-title="supersaftiger apfelkuchen" data-category="Nachtisch" data-search="supersaftiger apfelkuchen "><div class="recipe-image"><div class="image-placeholder"><span>✳</span><small>Rezeptnotiz</small></div><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Supersaftiger Apfelkuchen</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1140221220253617/Supersaftiger-Apfelkuchen.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="bretonischer apfelkuchen" data-category="Nachtisch" data-search="bretonischer apfelkuchen "><div class="recipe-image"><img src="https://www.tinastausendschoen.de/wp-content/uploads/2023/09/Einfacher-bretonischer-Apfelkuchen-4.jpg" alt="Bretonischer Apfelkuchen" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Bretonischer Apfelkuchen</h3><a class="recipe-link" href="https://www.tinastausendschoen.de/bester-einfacher-apfelkuchen-rezept/" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="gibanica" data-category="Nachtisch" data-search="gibanica "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/563611154675436/bilder/511664/crop-642x428/prekmurska-gibanica.jpg" alt="Gibanica" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Gibanica</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/563611154675436/Prekmurska-Gibanica.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="schokotarte" data-category="Nachtisch" data-search="schokotarte "><div class="recipe-image"><img src="https://images.eatsmarter.de/sites/default/files/styles/max_size/public/schokotarte-53055.jpg" alt="Schokotarte" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Schokotarte</h3><a class="recipe-link" href="https://eatsmarter.de/rezepte/schokotarte#ingredients" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="mokka-torte" data-category="Nachtisch" data-search="mokka-torte "><div class="recipe-image"><img src="https://a.storyblok.com/f/130848/800x534/c4e7662434/1171_16132__dsc2554_1.jpg" alt="Mokka-Torte" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Mokka-Torte</h3><a class="recipe-link" href="https://sallys-blog.de/rezepte/mokka-torte" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="mandarinen-schmand-kuchen mit vanille &amp; genialem guss" data-category="Nachtisch" data-search="mandarinen-schmand-kuchen mit vanille &amp; genialem guss "><div class="recipe-image"><img src="https://a.storyblok.com/f/130848/2999x2000/f0fc889384/sally-mandarine-schmand-kuchen_1.jpg" alt="Mandarinen-Schmand-Kuchen mit Vanille &amp; genialem Guss" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Mandarinen-Schmand-Kuchen mit Vanille &amp; genialem Guss</h3><a class="recipe-link" href="https://sallys-blog.de/rezepte/mandarinen-schmand-kuchen-mit-vanille-und-genialem-guss" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="schokomuffins" data-category="Nachtisch" data-search="schokomuffins "><div class="recipe-image"><img src="https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/700_530/public/2019-05/schokomuffins.jpg?h=a1e1a043&amp;itok=by_zr_C7" alt="Schokomuffins" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Schokomuffins</h3><a class="recipe-link" href="https://www.einfachbacken.de/rezepte/schokomuffins-saftig-schnell" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="schokoladensoufflé mit flüssigem kern" data-category="Nachtisch" data-search="schokoladensoufflé mit flüssigem kern "><div class="recipe-image"><img src="https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/700_530/public/2018-11/schokokuechlein_mit_fluessigem_kern_62156.jpg?h=4521fff0&amp;itok=F4BD6Fk9" alt="Schokoladensoufflé mit flüssigem Kern" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Schokoladensoufflé mit flüssigem Kern</h3><a class="recipe-link" href="https://www.einfachbacken.de/rezepte/schokomuffins-mit-fluessigem-kern-schneller-lava-cake" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="käsekuchen mit erdbeeren" data-category="Nachtisch" data-search="käsekuchen mit erdbeeren "><div class="recipe-image"><img src="https://www.simply-yummy.de/files/styles/tec_frontend_large/public/images/erdbeer-kaesekuchen_4644.jpg" alt="Käsekuchen mit Erdbeeren" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Käsekuchen mit Erdbeeren</h3><a class="recipe-link" href="https://www.simply-yummy.de/backen/kuchen/erdbeer-kaesekuchen" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="crème caramel" data-category="Nachtisch" data-search="crème caramel "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/240011097242262/bilder/1201792/crop-642x428/creme-caramel.jpg" alt="Crème Caramel" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Crème Caramel</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/29411007570964/Creme-Caramel.htmljoghu" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="tränenkuchen" data-category="Nachtisch" data-search="tränenkuchen "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/1255131230975627/bilder/1002167/crop-642x428/traenenkuchen-der-beste-kaesekuchen-der-welt.jpg" alt="Tränenkuchen" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Tränenkuchen</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/1255131230975627/Traenenkuchen-der-beste-Kaesekuchen-der-Welt.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="blaubeerkuchen mit skyr" data-category="Nachtisch" data-search="blaubeerkuchen mit skyr "><div class="recipe-image"><img src="https://img.chefkoch-cdn.de/rezepte/725881175344604/bilder/1035803/crop-642x428/finnischer-blaubeerkuchen-mit-kermaviili.jpg" alt="Blaubeerkuchen mit Skyr" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Blaubeerkuchen mit Skyr</h3><a class="recipe-link" href="https://www.chefkoch.de/rezepte/725881175344604/Finnischer-Blaubeerkuchen-mit-Kermaviili.html" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article><article class="recipe-card" data-title="dreifarbige torte" data-category="Nachtisch" data-search="dreifarbige torte "><div class="recipe-image"><img src="https://backen-mit-spass.de/images/content/1084/dreifarbige_schokotorte.jpg" alt="Dreifarbige Torte" loading="lazy"><span class="category-tag">Nachtisch</span></div><div class="recipe-content"><h3>Dreifarbige Torte</h3><a class="recipe-link" href="https://backen-mit-spass.de/rezepte/kuchen-und-torten/1084-dreifarbige-schokotorte" target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span></a></div></article></div></section><section class="category-section" id="drinks"><div class="section-heading"><span class="eyebrow">SAMMLUNG</span><h2>Drinks</h2><span class="section-count">1 Rezepte</span></div><div class="recipe-grid"><article class="recipe-card" data-title="apfelglühwein: 1/1 (apfelsaft naturtrüb, (1/1 rotwein + apfelwein)), ingwer, honig, zimt, sterneanis, orange, 4 gewürznelken" data-category="Drinks" data-search="apfelglühwein: 1/1 (apfelsaft naturtrüb, (1/1 rotwein + apfelwein)), ingwer, honig, zimt, sterneanis, orange, 4 gewürznelken "><div class="recipe-image"><img src="https://www.habe-ich-selbstgemacht.de/wp-content/uploads/2020/12/Apfel-Zimt-Gluehwein-Rezept-Titelbild-3-1024x576.jpg" alt="Apfelglühwein: 1/1 (Apfelsaft Naturtrüb, (1/1 Rotwein + Apfelwein)), Ingwer, Honig, Zimt, Sterneanis, Orange, 4 Gewürznelken" loading="lazy"><span class="category-tag">Drinks</span></div><div class="recipe-content"><h3>Apfelglühwein: 1/1 (Apfelsaft Naturtrüb, (1/1 Rotwein + Apfelwein)), Ingwer, Honig, Zimt, Sterneanis, Orange, 4 Gewürznelken</h3><span class="recipe-link muted">Eigene Notiz</span></div></article></div></section><div class="empty-state" id="emptyState"><strong>Nichts gefunden.</strong>Versuche einen anderen Suchbegriff oder eine andere Kategorie.</div></main>
-<footer class="footer"><div class="footer-inner"><div><strong>Gutes aus der Küche.</strong><p>Eine persönliche Sammlung, die mit jedem Rezept wächst.</p></div><a class="back-top" href="#top">Zurück nach oben ↑</a></div></footer>
-<script>
-const searchInput=document.getElementById('search'),categorySelect=document.getElementById('category'),cards=[...document.querySelectorAll('.recipe-card')],sections=[...document.querySelectorAll('.category-section')];
-function filterRecipes(){const q=searchInput.value.trim().toLocaleLowerCase('de'),cat=categorySelect.value;let visible=0;cards.forEach(card=>{const show=(!q||card.dataset.search.includes(q))&&(!cat||card.dataset.category===cat);card.classList.toggle('hidden',!show);if(show)visible++});sections.forEach(section=>{section.classList.toggle('hidden',![...section.querySelectorAll('.recipe-card')].some(card=>!card.classList.contains('hidden')))});document.getElementById('resultsCount').textContent=visible+(visible===1?' Rezept':' Rezepte');document.getElementById('emptyState').style.display=visible?'none':'block'}
-searchInput.addEventListener('input',filterRecipes);categorySelect.addEventListener('change',filterRecipes);
-</script></body></html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f3eb">
+    <meta name="description" content="Eine persönliche Sammlung von Lieblingsrezepten, Ideen und Küchen-Notizen.">
+    <title>Gutes aus der Küche | Rezeptsammlung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --paper: #f6f3eb;
+            --ink: #252c25;
+            --muted: #73796e;
+            --green: #425b46;
+            --orange: #d77c4a;
+            --line: #e4e0d6;
+            --white: #fffefa;
+            --shadow: 0 12px 35px rgba(37, 44, 37, .07)
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 110px
+        }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: "DM Sans", sans-serif
+        }
+
+        a {
+            color: inherit
+        }
+
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(246, 243, 235, .94);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--line)
+        }
+
+        .topbar-inner {
+            max-width: 1180px;
+            margin: auto;
+            padding: 15px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        .brand {
+            font-family: "Playfair Display", serif;
+            font-weight: 700;
+            font-size: 21px;
+            text-decoration: none
+        }
+
+        .brand-mark {
+            color: var(--orange)
+        }
+
+        .top-nav {
+            display: flex;
+            gap: 19px;
+            overflow: auto;
+            white-space: nowrap;
+            scrollbar-width: none
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--muted);
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .nav-link:hover {
+            color: var(--green)
+        }
+
+        .hero {
+            max-width: 1180px;
+            margin: auto;
+            padding: 76px 28px 42px;
+            display: grid;
+            grid-template-columns: 1.15fr .85fr;
+            align-items: center;
+            gap: 35px
+        }
+
+        .eyebrow {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: .18em;
+            color: var(--orange)
+        }
+
+        h1,
+        h2,
+        h3,
+        p {
+            margin-top: 0
+        }
+
+        .hero h1 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(44px, 6vw, 76px);
+            line-height: 1.02;
+            letter-spacing: -2.3px;
+            margin: 14px 0 18px
+        }
+
+        .hero h1 em {
+            font-weight: 500;
+            color: var(--green)
+        }
+
+        .hero-copy {
+            color: var(--muted);
+            font-size: 16px;
+            line-height: 1.75;
+            max-width: 510px
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px
+        }
+
+        .stat strong {
+            display: block;
+            font-family: "Playfair Display", serif;
+            font-size: 27px;
+            color: var(--green)
+        }
+
+        .stat span {
+            font-size: 11px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: .1em
+        }
+
+        .hero-art {
+            min-height: 290px;
+            position: relative;
+            display: grid;
+            place-items: center
+        }
+
+        .hero-plate {
+            width: min(330px, 75vw);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background: radial-gradient(circle, #fdfcf6 0 43%, #e8e1d2 44% 48%, #fffdf7 49% 62%, #d9d2c3 63% 65%, transparent 66%);
+            box-shadow: 0 25px 55px #393d2d20;
+            display: grid;
+            place-items: center;
+            font-size: 110px;
+            transform: rotate(-9deg)
+        }
+
+        .floating-note {
+            position: absolute;
+            background: var(--white);
+            padding: 13px 17px;
+            border-radius: 14px;
+            box-shadow: var(--shadow);
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .note-one {
+            top: 22px;
+            right: 5px;
+            transform: rotate(5deg)
+        }
+
+        .note-two {
+            bottom: 22px;
+            left: 2px;
+            transform: rotate(-5deg)
+        }
+
+        .controls-wrap {
+            max-width: 1180px;
+            margin: auto;
+            padding: 10px 28px 28px
+        }
+
+        .controls {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 14px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            box-shadow: var(--shadow)
+        }
+
+        .search-box {
+            flex: 1;
+            position: relative
+        }
+
+        .search-box span {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--muted)
+        }
+
+        input,
+        select {
+            width: 100%;
+            border: 1px solid var(--line);
+            border-radius: 11px;
+            background: #fffefa;
+            padding: 13px 14px;
+            font: inherit;
+            color: var(--ink);
+            outline: none
+        }
+
+        input {
+            padding-left: 42px
+        }
+
+        input:focus,
+        select:focus {
+            border-color: var(--green)
+        }
+
+        .results-count {
+            font-size: 12px;
+            color: var(--muted);
+            white-space: nowrap;
+            padding: 0 8px
+        }
+
+        .main {
+            max-width: 1180px;
+            margin: auto;
+            padding: 10px 28px 90px
+        }
+
+        .category-section {
+            margin: 32px 0 62px;
+            scroll-margin-top: 100px
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: end;
+            gap: 14px;
+            margin-bottom: 23px;
+            border-bottom: 1px solid var(--line);
+            padding-bottom: 14px
+        }
+
+        .section-heading .eyebrow {
+            margin-bottom: 7px
+        }
+
+        .section-heading h2 {
+            font-family: "Playfair Display", serif;
+            font-size: 35px;
+            letter-spacing: -.8px;
+            margin: 0
+        }
+
+        .section-count {
+            font-size: 11px;
+            color: var(--muted);
+            margin: 0 0 6px auto
+        }
+
+        .subcategory {
+            font-family: "Playfair Display", serif;
+            font-size: 22px;
+            margin: 28px 0 15px
+        }
+
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px
+        }
+
+        .recipe-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 17px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px #252c2509;
+            transition: .2s;
+            display: flex;
+            flex-direction: column;
+            min-width: 0
+        }
+
+        .recipe-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow)
+        }
+
+        .recipe-image {
+            height: 185px;
+            position: relative;
+            background: linear-gradient(135deg, #e9e4d7, #dce5d8);
+            overflow: hidden
+        }
+
+        .recipe-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block
+        }
+
+        .category-tag {
+            position: absolute;
+            left: 12px;
+            top: 12px;
+            background: #fffefaed;
+            padding: 6px 9px;
+            border-radius: 30px;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .07em;
+            text-transform: uppercase;
+            color: var(--green)
+        }
+
+        .image-placeholder {
+            height: 100%;
+            display: grid;
+            place-content: center;
+            text-align: center;
+            color: var(--green)
+        }
+
+        .image-placeholder span {
+            font-size: 42px
+        }
+
+        .image-placeholder small {
+            font-size: 10px;
+            letter-spacing: .1em;
+            text-transform: uppercase
+        }
+
+        .recipe-content {
+            padding: 17px 18px 18px;
+            display: flex;
+            flex-direction: column;
+            flex: 1
+        }
+
+        .recipe-content h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 20px;
+            line-height: 1.2;
+            margin: 0 0 12px
+        }
+
+        .recipe-notes {
+            padding-left: 17px;
+            margin: 0 0 15px;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.6
+        }
+
+        .recipe-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: auto;
+            text-decoration: none;
+            color: var(--green);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .06em;
+            text-transform: uppercase
+        }
+
+        .recipe-link.muted {
+            color: #92968c
+        }
+
+        .empty-state {
+            display: none;
+            text-align: center;
+            padding: 55px 20px;
+            color: var(--muted)
+        }
+
+        .empty-state strong {
+            display: block;
+            font-family: "Playfair Display", serif;
+            font-size: 25px;
+            color: var(--ink);
+            margin-bottom: 8px
+        }
+
+        .hidden {
+            display: none !important
+        }
+
+        .footer {
+            background: #26362b;
+            color: #e9eee6;
+            padding: 35px 28px
+        }
+
+        .footer-inner {
+            max-width: 1180px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            align-items: center
+        }
+
+        .footer p {
+            font-size: 12px;
+            color: #c1cbbf;
+            margin: 5px 0 0
+        }
+
+        .footer strong {
+            font-family: "Playfair Display", serif;
+            font-size: 20px
+        }
+
+        .back-top {
+            color: #e9eee6;
+            text-decoration: none;
+            font-size: 12px
+        }
+
+        @media(max-width:850px) {
+            .topbar-inner {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 12px
+            }
+
+            .top-nav {
+                width: 100%
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding-top: 55px
+            }
+
+            .hero-art {
+                min-height: 220px
+            }
+
+            .hero-plate {
+                width: 230px;
+                font-size: 80px
+            }
+
+            .note-one {
+                right: 12%
+            }
+
+            .note-two {
+                left: 10%
+            }
+
+            .recipe-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr))
+            }
+        }
+
+        @media(max-width:560px) {
+            .topbar-inner {
+                padding: 13px 18px
+            }
+
+            .hero {
+                padding: 43px 20px 25px;
+                gap: 10px
+            }
+
+            .hero h1 {
+                font-size: 49px
+            }
+
+            .hero-copy {
+                font-size: 14px
+            }
+
+            .hero-stats {
+                gap: 20px
+            }
+
+            .hero-art {
+                min-height: 205px
+            }
+
+            .hero-plate {
+                width: 205px
+            }
+
+            .floating-note {
+                font-size: 10px;
+                padding: 10px 12px
+            }
+
+            .controls-wrap {
+                padding: 10px 18px 22px
+            }
+
+            .controls {
+                flex-direction: column;
+                align-items: stretch
+            }
+
+            .results-count {
+                text-align: right
+            }
+
+            .main {
+                padding: 0 18px 65px
+            }
+
+            .section-heading h2 {
+                font-size: 29px
+            }
+
+            .recipe-grid {
+                grid-template-columns: 1fr;
+                gap: 14px
+            }
+
+            .recipe-image {
+                height: 205px
+            }
+
+            .category-section {
+                margin-bottom: 45px
+            }
+
+            .footer-inner {
+                align-items: flex-start;
+                flex-direction: column
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="topbar" id="top">
+        <div class="topbar-inner">
+            <a class="brand" href="#top">Gutes aus der Küche<span class="brand-mark">.</span>
+            </a>
+            <nav class="top-nav" aria-label="Rezeptkategorien">
+                <a class="nav-link" href="#suppen-und-eintöpfe">Suppen &amp; Eintöpfe</a>
+                <a class="nav-link" href="#hauptgericht">Hauptgericht</a>
+                <a class="nav-link" href="#aufstrich">Aufstrich</a>
+                <a class="nav-link" href="#fingerfood">Fingerfood</a>
+                <a class="nav-link" href="#salaten">Salaten</a>
+                <a class="nav-link" href="#soßen">Soßen</a>
+                <a class="nav-link" href="#nachtisch">Nachtisch</a>
+                <a class="nav-link" href="#drinks">Drinks</a>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div>
+            <div class="eyebrow">PERSÖNLICHE REZEPTESAMMLUNG</div>
+            <h1>Was kochen wir <em>heute?</em>
+            </h1>
+            <p class="hero-copy">Eine Sammlung guter Ideen für jeden Tag. Lieblingsgerichte, Fundstücke und kleine
+                Küchen-Notizen, alles an einem Ort.</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <strong>70</strong>
+                    <span>Rezeptideen</span>
+                </div>
+                <div class="stat">
+                    <strong>8</strong>
+                    <span>Kategorien</span>
+                </div>
+                <div class="stat">
+                    <strong>∞</strong>
+                    <span>Appetit</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+            <div class="hero-plate">🥗</div>
+            <div class="floating-note note-one">Mit Liebe gesammelt</div>
+            <div class="floating-note note-two">Gutes Essen. Gute Zeit.</div>
+        </div>
+    </section>
+    <div class="controls-wrap">
+        <div class="controls">
+            <label class="search-box">
+                <span>⌕</span>
+                <input id="search" type="search" placeholder="Rezept oder Zutat suchen …"
+                    aria-label="Rezepte durchsuchen">
+            </label>
+            <select id="category" aria-label="Kategorie auswählen">
+                <option value="">Alle Kategorien</option>
+                <option value="Suppen &amp; Eintöpfe">Suppen &amp; Eintöpfe</option>
+                <option value="Hauptgericht">Hauptgericht</option>
+                <option value="Aufstrich">Aufstrich</option>
+                <option value="Fingerfood">Fingerfood</option>
+                <option value="Salaten">Salaten</option>
+                <option value="Soßen">Soßen</option>
+                <option value="Nachtisch">Nachtisch</option>
+                <option value="Drinks">Drinks</option>
+            </select>
+            <div class="results-count" id="resultsCount">70 Rezepte</div>
+        </div>
+    </div>
+    <main class="main">
+        <section class="category-section" id="suppen-und-eintöpfe">
+            <div class="section-heading">
+                <span class="eyebrow">SAMMLUNG</span>
+                <h2>Suppen &amp; Eintöpfe</h2>
+                <span class="section-count">8 Rezepte</span>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="borschtsch" data-category="Suppen &amp; Eintöpfe"
+                    data-search="borschtsch weniger kartoffeln + 3 tomaten, 2 knoblauchzehen, 1/2 zitrone, 4 lorbeerblätter, tomatenmark, 1 petersilienwurzel(n), oder ½  knollensellerie">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/244081098181841/bilder/1462918/crop-642x428/borschtsch-borsch.jpg"
+                            alt="Borschtsch" loading="lazy">
+                        <span class="category-tag">Suppen &amp; Eintöpfe</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Borschtsch</h3>
+                        <ul class=recipe-notes>
+                            <li>weniger Kartoffeln + 3 Tomaten, 2 Knoblauchzehen, 1/2 Zitrone, 4 Lorbeerblätter,
+                                Tomatenmark, 1 Petersilienwurzel(n), oder ½ Knollensellerie</li>
+                        </ul>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/244081098181841/Borschtsch-Borsch.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="schwedische sommersuppe" data-category="Suppen &amp; Eintöpfe"
+                    data-search="schwedische sommersuppe ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1066811212153175/bilder/1516379/crop-642x428/schwedische-sommersuppe.jpg"
+                            alt="Schwedische Sommersuppe" loading="lazy">
+                        <span class="category-tag">Suppen &amp; Eintöpfe</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Schwedische Sommersuppe</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1066811212153175/Schwedische-Sommersuppe.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="kürbissuppe mit ingwer und kokosmilch"
+                    data-category="Suppen &amp; Eintöpfe" data-search="kürbissuppe mit ingwer und kokosmilch ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/259781101566295/bilder/1518870/crop-642x428/kuerbissuppe-mit-ingwer-und-kokosmilch.jpg"
+                            alt="Kürbissuppe mit Ingwer und Kokosmilch" loading="lazy">
+                        <span class="category-tag">Suppen &amp; Eintöpfe</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Kürbissuppe mit Ingwer und Kokosmilch</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/259781101566295/Kuerbissuppe-mit-Ingwer-und-Kokosmilch.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="käse-lauch-suppe mit champignons"
+                    data-category="Suppen &amp; Eintöpfe" data-search="käse-lauch-suppe mit champignons ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/106321044787522/bilder/669773/crop-642x428/kaesesuppe.jpg"
+                            alt="Käse-Lauch-Suppe mit Champignons" loading="lazy">
+                        <span class="category-tag">Suppen &amp; Eintöpfe</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Käse-Lauch-Suppe mit Champignons</h3>
+                        <a class="recipe-link" href="https://www.chefkoch.de/rezepte/106321044787522/Kaesesuppe.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="italienische minestrone" data-category="Suppen &amp; Eintöpfe"
+                    data-search="italienische minestrone ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/982331203688547/bilder/1039390/crop-642x428/italienische-minestrone.jpg"
+                            alt="Italienische Minestrone" loading="lazy">
+                        <span class="category-tag">Suppen &amp; Eintöpfe</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Italienische Minestrone</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/982331203688547/Italienische-Minestrone.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="karibischer süßkartoffel-kokos-eintopf"
+                    data-category="Suppen &amp; Eintöpfe"
+                    data-search="karibischer süßkartoffel-kokos-eintopf gewürzmischung: vollrohrzucker, kalahari wüstensalz, mango, kurkuma, rosmarin, kreuzkümmel, zitronenschalen, basilikum, chili, fenchel">
+                    <div class="recipe-image">
+                        <img src="https://img.hellofresh.com/w_384,q_auto,f_auto,c_limit,fl_lossy/hellofresh_s3/5f994c68334c8e3ebd476de0/step-baa83e37.jpg"
+                            alt="Karibischer Süßkartoffel-Kokos-Eintopf" loading="lazy">
+                        <span class="category-tag">Suppen &amp; Eintöpfe</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Karibischer Süßkartoffel-Kokos-Eintopf</h3>
+                        <ul class=recipe-notes>
+                            <li>Gewürzmischung: Vollrohrzucker, Kalahari Wüstensalz, Mango, Kurkuma, Rosmarin,
+                                Kreuzkümmel, Zitronenschalen, Basilikum, Chili, Fenchel</li>
+                        </ul>
+                        <a class="recipe-link"
+                            href="https://www.hellofresh.de/recipes/karibischer-suszkartoffel-kokos-eintopf-5f994c68334c8e3ebd476de0"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="laksa! scharfe hähnchen-glasnudel-suppe"
+                    data-category="Suppen &amp; Eintöpfe" data-search="laksa! scharfe hähnchen-glasnudel-suppe ">
+                    <div class="recipe-image">
+                        <img src="https://img.hellofresh.com/w_384,q_auto,f_auto,c_limit,fl_lossy/hellofresh_s3/5fa27cc688918b3f58259e57/step-3e54b50f.jpg"
+                            alt="Laksa! Scharfe Hähnchen-Glasnudel-Suppe" loading="lazy">
+                        <span class="category-tag">Suppen &amp; Eintöpfe</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Laksa! Scharfe Hähnchen-Glasnudel-Suppe</h3>
+                        <a class="recipe-link"
+                            href="https://www.hellofresh.de/recipes/laksa-scharfe-hahnchen-glasnudel-suppe-5fa27cc688918b3f58259e57"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="kokos-mangold suppe" data-category="Suppen &amp; Eintöpfe"
+                    data-search="kokos-mangold suppe ">
+                    <div class="recipe-image">
+                        <img src="https://images.eatsmarter.de/sites/default/files/styles/576x432/public/kokos-mangoldsuppe-37609-1.jpg"
+                            alt="Kokos-Mangold Suppe" loading="lazy">
+                        <span class="category-tag">Suppen &amp; Eintöpfe</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Kokos-Mangold Suppe</h3>
+                        <a class="recipe-link" href="https://eatsmarter.de/rezepte/kokos-mangoldsuppe" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="category-section" id="hauptgericht">
+            <div class="section-heading">
+                <span class="eyebrow">SAMMLUNG</span>
+                <h2>Hauptgericht</h2>
+                <span class="section-count">41 Rezepte</span>
+            </div>
+            <h3 class="subcategory">Teig</h3>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="kaspressknödel" data-category="Hauptgericht"
+                    data-search="kaspressknödel ">
+                    <div class="recipe-image">
+                        <img src="https://emmikochteinfach.de/wp-content/uploads/2025/02/Kaspressknoedel-Rezept-4.jpg"
+                            alt="Kaspressknödel" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Kaspressknödel</h3>
+                        <a class="recipe-link"
+                            href="https://www.tirol.at/blog/b-essen-und-trinken/so-schmeckt-tirol-kaspressknoedel"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="enchiladas mit rauchiger tomatensoße"
+                    data-category="Hauptgericht" data-search="enchiladas mit rauchiger tomatensoße ">
+                    <div class="recipe-image">
+                        <img src="https://img.hellofresh.com/w_384,q_auto,f_auto,c_limit,fl_lossy/hellofresh_s3/600afcf43e13254168534472/step-9d65c8ca.jpg"
+                            alt="Enchiladas mit rauchiger Tomatensoße" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Enchiladas mit rauchiger Tomatensoße</h3>
+                        <a class="recipe-link"
+                            href="https://www.hellofresh.at/recipes/enchiladas-mit-rauchiger-tomatensosze-thermomix-600afcf43e13254168534472/"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <h3 class="subcategory">Kartoffeln</h3>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="süßkartoffeln im ofen" data-category="Hauptgericht"
+                    data-search="süßkartoffeln im ofen ">
+                    <div class="recipe-image">
+                        <img src="https://image.essen-und-trinken.de/11955664/t/SE/v10/w960/r1/-/fjt-07-2005-suesskartoffeln-ofen-haupt-jpg--66842-.jpg"
+                            alt="Süßkartoffeln im Ofen" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Süßkartoffeln im Ofen</h3>
+                        <a class="recipe-link"
+                            href="https://www.essen-und-trinken.de/rezepte/35406-rzpt-suesskartoffeln-im-ofen"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="süßkartoffeln mit mozzarella" data-category="Hauptgericht"
+                    data-search="süßkartoffeln mit mozzarella ">
+                    <div class="recipe-image">
+                        <img src="https://image.essen-und-trinken.de/11918984/t/js/v8/w960/r1/-/suesskartoffeln-mit-mozzarella-965c1da687440ae06787a57afaf7c9ec-et2013090542-jpg--7151-.jpg"
+                            alt="Süßkartoffeln mit Mozzarella" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Süßkartoffeln mit Mozzarella</h3>
+                        <a class="recipe-link"
+                            href="https://www.essen-und-trinken.de/rezepte/58185-rzpt-suesskartoffeln-mit-mozzarella"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="loaded vegetarian baked sweet potato with salsa-dip"
+                    data-category="Hauptgericht" data-search="loaded vegetarian baked sweet potato with salsa-dip ">
+                    <div class="recipe-image">
+                        <img src="https://www.skinnytaste.com/wp-content/uploads/2015/03/Loaded-Sweet-Baked-Potato-550x797.jpg"
+                            alt="Loaded Vegetarian Baked Sweet Potato with Salsa-Dip" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Loaded Vegetarian Baked Sweet Potato with Salsa-Dip</h3>
+                        <a class="recipe-link"
+                            href="https://www.smarticular.net/salsa-rezept-dip-selber-machen-vorrat-nachos-tortilla-chips-sosse/"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="kartoffel-brokkoli-auflauf" data-category="Hauptgericht"
+                    data-search="kartoffel-brokkoli-auflauf ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/2365691375701643/bilder/1344010/crop-960x640/kartoffel-brokkoli-auflauf.jpg"
+                            alt="Kartoffel-Brokkoli-Auflauf" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Kartoffel-Brokkoli-Auflauf</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/2365691375701643/Kartoffel-Brokkoli-Auflauf.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <h3 class="subcategory">Nudeln</h3>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="mama brandls bolognese" data-category="Hauptgericht"
+                    data-search="mama brandls bolognese dosentomaten, rotwein, bolognesegewürz, 1 tl zucker">
+                    <div class="recipe-image">
+                        <img src="https://res.cloudinary.com/dj3u6cnzh/image/upload/c_fill,w_1440/v1/hausmed/recipe/32feffb626610cab6da34c5cda2e5813.jpg"
+                            alt="Mama Brandls Bolognese" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Mama Brandls Bolognese</h3>
+                        <ul class=recipe-notes>
+                            <li>Dosentomaten, Rotwein, Bolognesegewürz, 1 TL Zucker</li>
+                        </ul>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/393031127655461/Spaghetti-Bolognese.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="italienischer nudelsalat" data-category="Hauptgericht"
+                    data-search="italienischer nudelsalat ">
+                    <div class="recipe-image">
+                        <img src="https://kochkarussell.com/wp-content/uploads/2018/07/Mediterraner-Nudelsalat-mit-Tomaten-Rucola-und-Mozzarella-1.jpg"
+                            alt="italienischer Nudelsalat" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>italienischer Nudelsalat</h3>
+                        <a class="recipe-link" href="https://kochkarussell.com/italienischer-nudelsalat-einfach/"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="nudeln mit lachs und sahne-sauce" data-category="Hauptgericht"
+                    data-search="nudeln mit lachs und sahne-sauce ">
+                    <div class="recipe-image">
+                        <img src="https://cdn.recipes.lidl/images-v2/recipes/de-DE/52a19e6a-f850-4726-b0e5-b9f4ab91ed19/16x9_768w_nudeln-mit-lachs-und-sahne-sauce-1774377071.avif"
+                            alt="Nudeln mit Lachs und Sahne-Sauce" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Nudeln mit Lachs und Sahne-Sauce</h3>
+                        <a class="recipe-link"
+                            href="https://www.lidl-kochen.de/rezeptwelt/nudeln-mit-lachs-und-sahne-sauce-144484?utm_source=Lidl%20Plus&amp;utm_medium=Home%20Module"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="brokkoli-nudel-auflauf" data-category="Hauptgericht"
+                    data-search="brokkoli-nudel-auflauf ">
+                    <div class="recipe-image">
+                        <img src="https://images.lecker.de/brokkoli-nudel-auflauf,id=65d367f9,b=lecker,w=1200,rm=sk.webp"
+                            alt="Brokkoli-Nudel-Auflauf" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Brokkoli-Nudel-Auflauf</h3>
+                        <a class="recipe-link" href="https://www.lecker.de/brokkoli-nudel-auflauf-34924.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="one pot nudeln mit zweierlei tomaten und oliven"
+                    data-category="Hauptgericht" data-search="one pot nudeln mit zweierlei tomaten und oliven ">
+                    <div class="recipe-image">
+                        <img src="https://cdn.recipes.lidl/images-v2/recipes/de-DE/dbee9274-5104-44b1-a8d6-e28362cbec9a/16x9_768w_one-pot-nudeln-mit-zweierlei-tomaten-und-oliven-1774377076.avif"
+                            alt="One Pot Nudeln mit zweierlei Tomaten und Oliven" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>One Pot Nudeln mit zweierlei Tomaten und Oliven</h3>
+                        <a class="recipe-link"
+                            href="https://www.lidl-kochen.de/rezeptwelt/one-pot-nudeln-mit-zweierlei-tomaten-und-oliven-146720?utm_source=Lidl%20Plus&amp;utm_medium=Home%20Module"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="schupfnudelpfanne" data-category="Hauptgericht"
+                    data-search="schupfnudelpfanne ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/3852431586707065/bilder/1444688/crop-960x640/schupfnudelpfanne.jpg"
+                            alt="Schupfnudelpfanne" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Schupfnudelpfanne</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/3852431586707065/Schupfnudelpfanne.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="asiapfanne" data-category="Hauptgericht"
+                    data-search="asiapfanne ">
+                    <div class="recipe-image">
+                        <img src="https://ais.kochbar.de/kbrezept/506465_856926/24-05goci/600x450/2248/asiapfanne-rezept.jpg"
+                            alt="Asiapfanne" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Asiapfanne</h3>
+                        <a class="recipe-link" href="https://www.gutekueche.at/asiapfanne-rezept-30636" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="asiatische bratnudeln" data-category="Hauptgericht"
+                    data-search="asiatische bratnudeln ">
+                    <div class="recipe-image">
+                        <img src="https://image.essen-und-trinken.de/12181780/t/wF/v3/w960/r1/-/eut102020146-bratnudeln-jpg--67644-.jpg"
+                            alt="Asiatische Bratnudeln" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Asiatische Bratnudeln</h3>
+                        <a class="recipe-link" href="https://www.essen-und-trinken.de/rezepte/91689-rzpt-bratnudeln"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="gebratene asia-nudeln" data-category="Hauptgericht"
+                    data-search="gebratene asia-nudeln ">
+                    <div class="recipe-image">
+                        <img src="https://www.tastybits.de/wp-content/uploads/2021/03/gebratene-asia-nudeln-1170x780.jpg"
+                            alt="Gebratene Asia-Nudeln" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Gebratene Asia-Nudeln</h3>
+                        <a class="recipe-link"
+                            href="https://www.tastybits.de/rezepte/pasta-nudeln/gebratene-asia-nudeln/#rezept"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="nudeln mit thunfisch, kapern und sardellen"
+                    data-category="Hauptgericht" data-search="nudeln mit thunfisch, kapern und sardellen ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1789341289229348/bilder/1230213/crop-642x428/tortiglioni-mit-thunfisch-kapern-und-sardellen.jpg"
+                            alt="Nudeln mit Thunfisch, Kapern und Sardellen" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Nudeln mit Thunfisch, Kapern und Sardellen</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1789341289229348/Tortiglioni-mit-Thunfisch-Kapern-und-Sardellen.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="kirschtomaten-pasta auf kaper(n)fahrt"
+                    data-category="Hauptgericht" data-search="kirschtomaten-pasta auf kaper(n)fahrt ">
+                    <div class="recipe-image">
+                        <img src="https://images.lecker.de/kirschtomaten-pasta-auf-kapernfahrt,id=535e6332,b=lecker,w=1200,rm=sk.webp"
+                            alt="Kirschtomaten-Pasta auf Kaper(n)fahrt" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Kirschtomaten-Pasta auf Kaper(n)fahrt</h3>
+                        <a class="recipe-link"
+                            href="https://www.lecker.de/kirschtomaten-pasta-auf-kapernfahrt-78486.html" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="gorgonzola-spinat soße" data-category="Hauptgericht"
+                    data-search="gorgonzola-spinat soße ">
+                    <div class="recipe-image">
+                        <img src="https://www.edeka.de/uploads/rezepte/rez_edeka-gorgonzola-spinat-sosse-rezept-e-h.jpg?cwidth=720&amp;cheight=405&amp;x=360&amp;y=202"
+                            alt="Gorgonzola-Spinat Soße" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Gorgonzola-Spinat Soße</h3>
+                        <a class="recipe-link" href="https://www.edeka.de/rezepte/rezept/gorgonzola-spinat-sosse.jsp"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="linsenlasagne" data-category="Hauptgericht"
+                    data-search="linsenlasagne ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/817571186296443/bilder/1024310/crop-960x640/linsenlasagne.jpg"
+                            alt="Linsenlasagne" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Linsenlasagne</h3>
+                        <a class="recipe-link" href="https://www.chefkoch.de/rezepte/817571186296443/Linsenlasagne.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="spinatlasagne" data-category="Hauptgericht"
+                    data-search="spinatlasagne ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1231981228220302/bilder/913531/crop-960x640/spinatlasagne.jpg"
+                            alt="Spinatlasagne" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Spinatlasagne</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1231981228220302/Spinatlasagne.html" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <h3 class="subcategory">Reis</h3>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="usbekische pilaw" data-category="Hauptgericht"
+                    data-search="usbekische pilaw ">
+                    <div class="recipe-image">
+                        <img src="https://assets.ichkoche.at/image/4/30664.jpg?v=0&amp;twic=v1/focus=50px50p/cover=496x384"
+                            alt="Usbekische Pilaw" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Usbekische Pilaw</h3>
+                        <a class="recipe-link" href="https://www.ichkoche.at/usbekische-pilaw-rezept-190636"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="japanische reisbowl mit edamame" data-category="Hauptgericht"
+                    data-search="japanische reisbowl mit edamame ">
+                    <div class="recipe-image">
+                        <img src="https://img.hellofresh.com/c_fit,f_auto,fl_lossy,h_1100,q_50,w_2600/hellofresh_s3/image/5f64b2a12b2f1e56ca6c9495-a38f78ab.jpg"
+                            alt="Japanische Reisbowl mit Edamame" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Japanische Reisbowl mit Edamame</h3>
+                        <a class="recipe-link"
+                            href="https://www.hellofresh.de/recipes/japanische-reisbowl-mit-edamame-5f5e0704aa02b95e162f37f9"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="protein-packed buddha bowl" data-category="Hauptgericht"
+                    data-search="protein-packed buddha bowl ">
+                    <div class="recipe-image">
+                        <img src="https://www.eatingbirdfood.com/wp-content/uploads/2022/04/buddha-bowl-hero-633x950.jpg"
+                            alt="Protein-Packed Buddha Bowl" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Protein-Packed Buddha Bowl</h3>
+                        <a class="recipe-link" href="https://tasty.co/recipe/protein-packed-buddha-bowl" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="pilzrisotto" data-category="Hauptgericht"
+                    data-search="pilzrisotto ">
+                    <div class="recipe-image">
+                        <img src="https://www.einfachkochen.de/sites/einfachkochen.de/files/styles/1946_1460/public/2021-08/5-pilz-risotto-quer-4511.jpg"
+                            alt="Pilzrisotto" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Pilzrisotto</h3>
+                        <a class="recipe-link" href="https://www.eatbetter.de/rezepte/pilzrisotto-so-cremig-lecker"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="kürbisrisotto" data-category="Hauptgericht"
+                    data-search="kürbisrisotto ">
+                    <div class="recipe-image">
+                        <img src="https://cdn.veggies.de/wp-content/uploads/2019/10/06151441/K%C3%BCrbisrisotto_Aufsicht_2550_vegan_veggies-1920x1280.webp"
+                            alt="Kürbisrisotto" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Kürbisrisotto</h3>
+                        <a class="recipe-link" href="https://www.gaumenfreundin.de/wprm_print/36973" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="linsencurry" data-category="Hauptgericht"
+                    data-search="linsencurry ">
+                    <div class="recipe-image">
+                        <img src="https://emmikochteinfach.de/wp-content/uploads/2024/01/Linsencurry-1.webp"
+                            alt="Linsencurry" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Linsencurry</h3>
+                        <a class="recipe-link" href="https://emmikochteinfach.de/linsencurry/" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="linsen kürbis curry" data-category="Hauptgericht"
+                    data-search="linsen kürbis curry ">
+                    <div class="recipe-image">
+                        <img src="https://klaraslife.com/wp-content/uploads/2020/10/5G7A0921.jpg"
+                            alt="Linsen Kürbis Curry" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Linsen Kürbis Curry</h3>
+                        <a class="recipe-link" href="https://klaraslife.com/de/linsen-kuerbis-curry/" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="tofu curry" data-category="Hauptgericht"
+                    data-search="tofu curry ">
+                    <div class="recipe-image">
+                        <img src="https://www.madamecuisine.de/wp-content/uploads/2023/01/crispy-tofu-curry-featured-360x360.jpg"
+                            alt="Tofu Curry" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Tofu Curry</h3>
+                        <a class="recipe-link" href="https://www.madamecuisine.de/crispy-tofu-curry/#recipe"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <h3 class="subcategory">Gemüse</h3>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="halloumi auf ofengemüse" data-category="Hauptgericht"
+                    data-search="halloumi auf ofengemüse ">
+                    <div class="recipe-image">
+                        <img src="https://img.hellofresh.com/c_fit,f_auto,fl_lossy,h_1100,q_30,w_2600/hellofresh_s3/image/halloumi-auf-ofengemuse-129578ec.jpg"
+                            alt="Halloumi auf Ofengemüse" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Halloumi auf Ofengemüse</h3>
+                        <a class="recipe-link"
+                            href="https://www.hellofresh.de/recipes/halloumi-auf-ofengemuse-594cc4c23131003aeb7acaf2"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="gemüse aus dem backofen -- extra zutaten: pastinak"
+                    data-category="Hauptgericht" data-search="gemüse aus dem backofen -- extra zutaten: pastinak ">
+                    <div class="recipe-image">
+                        <img src="https://www.gaumenfreundin.de/wp-content/uploads/2021/07/Gegrilltes-Gemuese-Ofen.jpg"
+                            alt="Gemüse aus dem Backofen -- Extra Zutaten: Pastinak" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Gemüse aus dem Backofen -- Extra Zutaten: Pastinak</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/582911157436595/Gemuese-aus-dem-Backofen.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="shakshuka" data-category="Hauptgericht"
+                    data-search="shakshuka ">
+                    <div class="recipe-image">
+                        <img src="https://foodgasm.de/wp-content/uploads/2021/12/shakshuka-23.jpg" alt="Shakshuka"
+                            loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Shakshuka</h3>
+                        <a class="recipe-link" href="https://foodgasm.de/wprm_print/1236" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <h3 class="subcategory">Couscous</h3>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="couscouspfanne mit joghurt-dip" data-category="Hauptgericht"
+                    data-search="couscouspfanne mit joghurt-dip ">
+                    <div class="recipe-image">
+                        <img src="https://www.kuechengoetter.de/uploads/media/452x452/03/54283-couscouspfanne-mit-joghurt-dip.webp?v=1-0"
+                            alt="Couscouspfanne mit Joghurt-Dip" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Couscouspfanne mit Joghurt-Dip</h3>
+                        <a class="recipe-link"
+                            href="https://www.kuechengoetter.de/rezepte/couscouspfanne-mit-joghurt-dip-58672"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="bunter gemüse-couscous mit joghurt-kräuter-soße"
+                    data-category="Hauptgericht" data-search="bunter gemüse-couscous mit joghurt-kräuter-soße ">
+                    <div class="recipe-image">
+                        <img src="https://c.rewe-static.de/34581240/2/34581240.png"
+                            alt="Bunter Gemüse-Couscous mit Joghurt-Kräuter-Soße" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Bunter Gemüse-Couscous mit Joghurt-Kräuter-Soße</h3>
+                        <a class="recipe-link"
+                            href="https://www.rewe.de/rezepte/bunter-gemuese-couscous-joghurt-kraeuter/" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="bunte couscous-pfanne" data-category="Hauptgericht"
+                    data-search="bunte couscous-pfanne ">
+                    <div class="recipe-image">
+                        <div class="image-placeholder">
+                            <span>✳</span>
+                            <small>Rezeptnotiz</small>
+                        </div>
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Bunte Couscous-Pfanne</h3>
+                        <a class="recipe-link"
+                            href="https://www.hellofresh.de/recipes/bunte-couscous-gemuse-pfanne-5c4f2b6be3f33963411c4522"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <h3 class="subcategory">Sonstiges Getreide</h3>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="feta-kichererbsen-curry" data-category="Hauptgericht"
+                    data-search="feta-kichererbsen-curry ">
+                    <div class="recipe-image">
+                        <img src="https://images.lecker.de/feta-kichererbsen-curry,id=8cd48531,b=lecker,w=1200,rm=sk.webp"
+                            alt="Feta-Kichererbsen-Curry" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Feta-Kichererbsen-Curry</h3>
+                        <a class="recipe-link" href="https://www.lecker.de/feta-kichererbsen-curry-67055.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card"
+                    data-title="buchweizen - gemüse - pfanne + möhren, kirschtomaten. blattspinat?"
+                    data-category="Hauptgericht"
+                    data-search="buchweizen - gemüse - pfanne + möhren, kirschtomaten. blattspinat? ">
+                    <div class="recipe-image">
+                        <div class="image-placeholder">
+                            <span>✳</span>
+                            <small>Rezeptnotiz</small>
+                        </div>
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Buchweizen - Gemüse - Pfanne + Möhren, Kirschtomaten. Blattspinat?</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/474851141283872/Buchweizen-Gemuese-Pfanne.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <h3 class="subcategory">Fisch</h3>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="gebackener fisch in alu" data-category="Hauptgericht"
+                    data-search="gebackener fisch in alu ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1781431288009009/bilder/623992/crop-642x428/regenbogenforellen-in-butter-mit-lauch-und-moehren.jpg"
+                            alt="Gebackener Fisch in Alu" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Gebackener Fisch in Alu</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1781431288009009/Regenbogenforellen-in-Butter-mit-Lauch-und-Moehren.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="räucherfisch mit kartoffeln &amp; salat"
+                    data-category="Hauptgericht" data-search="räucherfisch mit kartoffeln &amp; salat ">
+                    <div class="recipe-image">
+                        <img src="https://valentinas-kochbuch.de/wp-content/uploads/2021/09/rezept-raeucherforelle-marktsalat.jpg"
+                            alt="Räucherfisch mit Kartoffeln &amp; Salat" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Räucherfisch mit Kartoffeln &amp; Salat</h3>
+                        <a class="recipe-link"
+                            href="https://valentinas-kochbuch.de/rezept-von-michael-wickert-raeucherforelle-mit-marktsalat-und-meerrettich/"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <h3 class="subcategory">Quiche</h3>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="lachs-quiche" data-category="Hauptgericht"
+                    data-search="lachs-quiche ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/130711056199955/bilder/871077/crop-642x428/lachs-quiche.jpg"
+                            alt="Lachs-Quiche" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Lachs-Quiche</h3>
+                        <a class="recipe-link" href="https://www.chefkoch.de/rezepte/130711056199955/Lachs-Quiche.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="quiche mit spinat und ziegenfrischkäse"
+                    data-category="Hauptgericht" data-search="quiche mit spinat und ziegenfrischkäse ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1417921246631343/bilder/428014/crop-642x428/quiche-mit-spinat-und-ziegenfrischkaese.jpg"
+                            alt="Quiche mit Spinat und Ziegenfrischkäse" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Quiche mit Spinat und Ziegenfrischkäse</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1417921246631343/Quiche-mit-Spinat-und-Ziegenfrischkaese.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="usbekischer pilaw" data-category="Hauptgericht"
+                    data-search="usbekischer pilaw extra gewürze: lorbeerblatt, ingwer, paprikapulver, petersilie/dill.">
+                    <div class="recipe-image">
+                        <img src="https://assets.ichkoche.at/image/4/30664.jpg?v=0&amp;twic=v1/focus=50px50p/cover=992x768"
+                            alt="Usbekischer Pilaw" loading="lazy">
+                        <span class="category-tag">Hauptgericht</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Usbekischer Pilaw</h3>
+                        <ul class=recipe-notes>
+                            <li>extra Gewürze: Lorbeerblatt, Ingwer, Paprikapulver, Petersilie/Dill.</li>
+                        </ul>
+                        <a class="recipe-link" href="https://www.ichkoche.de/usbekische-pilaw-rezept-190636"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="category-section" id="aufstrich">
+            <div class="section-heading">
+                <span class="eyebrow">SAMMLUNG</span>
+                <h2>Aufstrich</h2>
+                <span class="section-count">3 Rezepte</span>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="bayrischer obazda" data-category="Aufstrich"
+                    data-search="bayrischer obazda ">
+                    <div class="recipe-image">
+                        <img src="https://cdn.bbqpit.de/wp-content/uploads/2016/09/Obazda-02.jpg"
+                            alt="Bayrischer Obazda" loading="lazy">
+                        <span class="category-tag">Aufstrich</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Bayrischer Obazda</h3>
+                        <a class="recipe-link"
+                            href="https://www.sueddeutsche.de/bayern/rezept-so-geht-der-offizielle-bayerische-obazde-1.3614465"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="bärlauch - schafskäsecreme" data-category="Aufstrich"
+                    data-search="bärlauch - schafskäsecreme ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1859851301304100/bilder/344231/crop-960x640/baerlauch-schafskaesecreme.jpg"
+                            alt="Bärlauch - Schafskäsecreme" loading="lazy">
+                        <span class="category-tag">Aufstrich</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Bärlauch - Schafskäsecreme</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1859851301304100/Baerlauch-Schafskaesecreme.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="humus" data-category="Aufstrich" data-search="humus ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1220881227513212/bilder/1069672/crop-960x640/hummus-bi-tahina.jpg"
+                            alt="Humus" loading="lazy">
+                        <span class="category-tag">Aufstrich</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Humus</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1220881227513212/Hummus-bi-Tahina.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="category-section" id="fingerfood">
+            <div class="section-heading">
+                <span class="eyebrow">SAMMLUNG</span>
+                <h2>Fingerfood</h2>
+                <span class="section-count">2 Rezepte</span>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="blätterteig - lachs - schnecken" data-category="Fingerfood"
+                    data-search="blätterteig - lachs - schnecken ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1284471233769588/bilder/767039/crop-642x428/blaetterteig-lachs-schnecken.jpg"
+                            alt="Blätterteig - Lachs - Schnecken" loading="lazy">
+                        <span class="category-tag">Fingerfood</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Blätterteig - Lachs - Schnecken</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1284471233769588/Blaetterteig-Lachs-Schnecken.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="blätterteig-dreiecke mit spinat und feta"
+                    data-category="Fingerfood" data-search="blätterteig-dreiecke mit spinat und feta ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1044791209447686/bilder/1551817/crop-642x428/blaetterteig-dreiecke-mit-spinat-und-feta.jpg"
+                            alt="Blätterteig-Dreiecke mit Spinat und Feta" loading="lazy">
+                        <span class="category-tag">Fingerfood</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Blätterteig-Dreiecke mit Spinat und Feta</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1044791209447686/Blaetterteig-Dreiecke-mit-Spinat-und-Feta.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="category-section" id="salaten">
+            <div class="section-heading">
+                <span class="eyebrow">SAMMLUNG</span>
+                <h2>Salaten</h2>
+                <span class="section-count">1 Rezepte</span>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="mamas sauerkraut" data-category="Salaten"
+                    data-search="mamas sauerkraut ~1200-1300g ganz weißkohl 1 möhre (10-15cm lang) 1 suppenlöffel salz (steinsalz!) ins glas, wasserflasche drauf mitm teller dazwischen. an den 2-3 tagen jeweils umrühren. prüfen, ob zu sauer.">
+                    <div class="recipe-image">
+                        <div class="image-placeholder">
+                            <span>✳</span>
+                            <small>Rezeptnotiz</small>
+                        </div>
+                        <span class="category-tag">Salaten</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Mamas Sauerkraut</h3>
+                        <ul class=recipe-notes>
+                            <li>~1200-1300g ganz Weißkohl</li>
+                            <li>1 Möhre (10-15cm lang)</li>
+                            <li>1 Suppenlöffel Salz (Steinsalz!)</li>
+                            <li>Ins Glas, Wasserflasche drauf mitm Teller dazwischen. An den 2-3 Tagen jeweils umrühren.
+                                Prüfen, ob zu sauer.</li>
+                        </ul>
+                        <span class="recipe-link muted">Eigene Notiz</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="category-section" id="soßen">
+            <div class="section-heading">
+                <span class="eyebrow">SAMMLUNG</span>
+                <h2>Soßen</h2>
+                <span class="section-count">1 Rezepte</span>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="balsamico-senf-honig-dressing" data-category="Soßen"
+                    data-search="balsamico-senf-honig-dressing balsamico, senf, honig und olivenöl kräftig verrühren und mit salz und pfeffer würzen.">
+                    <div class="recipe-image">
+                        <div class="image-placeholder">
+                            <span>✳</span>
+                            <small>Rezeptnotiz</small>
+                        </div>
+                        <span class="category-tag">Soßen</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Balsamico-Senf-Honig-Dressing</h3>
+                        <ul class=recipe-notes>
+                            <li>Balsamico, Senf, Honig und Olivenöl kräftig verrühren und mit Salz und Pfeffer würzen.
+                            </li>
+                        </ul>
+                        <span class="recipe-link muted">Eigene Notiz</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="category-section" id="nachtisch">
+            <div class="section-heading">
+                <span class="eyebrow">SAMMLUNG</span>
+                <h2>Nachtisch</h2>
+                <span class="section-count">13 Rezepte</span>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card" data-title="supersaftiger apfelkuchen" data-category="Nachtisch"
+                    data-search="supersaftiger apfelkuchen ">
+                    <div class="recipe-image">
+                        <div class="image-placeholder">
+                            <span>✳</span>
+                            <small>Rezeptnotiz</small>
+                        </div>
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Supersaftiger Apfelkuchen</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1140221220253617/Supersaftiger-Apfelkuchen.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="bretonischer apfelkuchen" data-category="Nachtisch"
+                    data-search="bretonischer apfelkuchen ">
+                    <div class="recipe-image">
+                        <img src="https://www.tinastausendschoen.de/wp-content/uploads/2023/09/Einfacher-bretonischer-Apfelkuchen-4.jpg"
+                            alt="Bretonischer Apfelkuchen" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Bretonischer Apfelkuchen</h3>
+                        <a class="recipe-link"
+                            href="https://www.tinastausendschoen.de/bester-einfacher-apfelkuchen-rezept/"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="gibanica" data-category="Nachtisch" data-search="gibanica ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/563611154675436/bilder/511664/crop-642x428/prekmurska-gibanica.jpg"
+                            alt="Gibanica" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Gibanica</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/563611154675436/Prekmurska-Gibanica.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="schokotarte" data-category="Nachtisch"
+                    data-search="schokotarte ">
+                    <div class="recipe-image">
+                        <img src="https://images.eatsmarter.de/sites/default/files/styles/max_size/public/schokotarte-53055.jpg"
+                            alt="Schokotarte" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Schokotarte</h3>
+                        <a class="recipe-link" href="https://eatsmarter.de/rezepte/schokotarte#ingredients"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="mokka-torte" data-category="Nachtisch"
+                    data-search="mokka-torte ">
+                    <div class="recipe-image">
+                        <img src="https://a.storyblok.com/f/130848/800x534/c4e7662434/1171_16132__dsc2554_1.jpg"
+                            alt="Mokka-Torte" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Mokka-Torte</h3>
+                        <a class="recipe-link" href="https://sallys-blog.de/rezepte/mokka-torte" target="_blank"
+                            rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="mandarinen-schmand-kuchen mit vanille &amp; genialem guss"
+                    data-category="Nachtisch" data-search="mandarinen-schmand-kuchen mit vanille &amp; genialem guss ">
+                    <div class="recipe-image">
+                        <img src="https://a.storyblok.com/f/130848/2999x2000/f0fc889384/sally-mandarine-schmand-kuchen_1.jpg"
+                            alt="Mandarinen-Schmand-Kuchen mit Vanille &amp; genialem Guss" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Mandarinen-Schmand-Kuchen mit Vanille &amp; genialem Guss</h3>
+                        <a class="recipe-link"
+                            href="https://sallys-blog.de/rezepte/mandarinen-schmand-kuchen-mit-vanille-und-genialem-guss"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="schokomuffins" data-category="Nachtisch"
+                    data-search="schokomuffins ">
+                    <div class="recipe-image">
+                        <img src="https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/700_530/public/2019-05/schokomuffins.jpg?h=a1e1a043&amp;itok=by_zr_C7"
+                            alt="Schokomuffins" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Schokomuffins</h3>
+                        <a class="recipe-link" href="https://www.einfachbacken.de/rezepte/schokomuffins-saftig-schnell"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="schokoladensoufflé mit flüssigem kern"
+                    data-category="Nachtisch" data-search="schokoladensoufflé mit flüssigem kern ">
+                    <div class="recipe-image">
+                        <img src="https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/700_530/public/2018-11/schokokuechlein_mit_fluessigem_kern_62156.jpg?h=4521fff0&amp;itok=F4BD6Fk9"
+                            alt="Schokoladensoufflé mit flüssigem Kern" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Schokoladensoufflé mit flüssigem Kern</h3>
+                        <a class="recipe-link"
+                            href="https://www.einfachbacken.de/rezepte/schokomuffins-mit-fluessigem-kern-schneller-lava-cake"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="käsekuchen mit erdbeeren" data-category="Nachtisch"
+                    data-search="käsekuchen mit erdbeeren ">
+                    <div class="recipe-image">
+                        <img src="https://www.simply-yummy.de/files/styles/tec_frontend_large/public/images/erdbeer-kaesekuchen_4644.jpg"
+                            alt="Käsekuchen mit Erdbeeren" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Käsekuchen mit Erdbeeren</h3>
+                        <a class="recipe-link" href="https://www.simply-yummy.de/backen/kuchen/erdbeer-kaesekuchen"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="crème caramel" data-category="Nachtisch"
+                    data-search="crème caramel ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/240011097242262/bilder/1201792/crop-642x428/creme-caramel.jpg"
+                            alt="Crème Caramel" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Crème Caramel</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/29411007570964/Creme-Caramel.htmljoghu"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="tränenkuchen" data-category="Nachtisch"
+                    data-search="tränenkuchen ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/1255131230975627/bilder/1002167/crop-642x428/traenenkuchen-der-beste-kaesekuchen-der-welt.jpg"
+                            alt="Tränenkuchen" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Tränenkuchen</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/1255131230975627/Traenenkuchen-der-beste-Kaesekuchen-der-Welt.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="blaubeerkuchen mit skyr" data-category="Nachtisch"
+                    data-search="blaubeerkuchen mit skyr ">
+                    <div class="recipe-image">
+                        <img src="https://img.chefkoch-cdn.de/rezepte/725881175344604/bilder/1035803/crop-642x428/finnischer-blaubeerkuchen-mit-kermaviili.jpg"
+                            alt="Blaubeerkuchen mit Skyr" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Blaubeerkuchen mit Skyr</h3>
+                        <a class="recipe-link"
+                            href="https://www.chefkoch.de/rezepte/725881175344604/Finnischer-Blaubeerkuchen-mit-Kermaviili.html"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="recipe-card" data-title="dreifarbige torte" data-category="Nachtisch"
+                    data-search="dreifarbige torte ">
+                    <div class="recipe-image">
+                        <img src="https://backen-mit-spass.de/images/content/1084/dreifarbige_schokotorte.jpg"
+                            alt="Dreifarbige Torte" loading="lazy">
+                        <span class="category-tag">Nachtisch</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Dreifarbige Torte</h3>
+                        <a class="recipe-link"
+                            href="https://backen-mit-spass.de/rezepte/kuchen-und-torten/1084-dreifarbige-schokotorte"
+                            target="_blank" rel="noopener noreferrer">Rezept öffnen <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="category-section" id="drinks">
+            <div class="section-heading">
+                <span class="eyebrow">SAMMLUNG</span>
+                <h2>Drinks</h2>
+                <span class="section-count">1 Rezepte</span>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card"
+                    data-title="apfelglühwein: 1/1 (apfelsaft naturtrüb, (1/1 rotwein + apfelwein)), ingwer, honig, zimt, sterneanis, orange, 4 gewürznelken"
+                    data-category="Drinks"
+                    data-search="apfelglühwein: 1/1 (apfelsaft naturtrüb, (1/1 rotwein + apfelwein)), ingwer, honig, zimt, sterneanis, orange, 4 gewürznelken ">
+                    <div class="recipe-image">
+                        <img src="https://www.habe-ich-selbstgemacht.de/wp-content/uploads/2020/12/Apfel-Zimt-Gluehwein-Rezept-Titelbild-3-1024x576.jpg"
+                            alt="Apfelglühwein: 1/1 (Apfelsaft Naturtrüb, (1/1 Rotwein + Apfelwein)), Ingwer, Honig, Zimt, Sterneanis, Orange, 4 Gewürznelken"
+                            loading="lazy">
+                        <span class="category-tag">Drinks</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Apfelglühwein: 1/1 (Apfelsaft Naturtrüb, (1/1 Rotwein + Apfelwein)), Ingwer, Honig, Zimt,
+                            Sterneanis, Orange, 4 Gewürznelken</h3>
+                        <span class="recipe-link muted">Eigene Notiz</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <div class="empty-state" id="emptyState">
+            <strong>Nichts gefunden.</strong>Versuche einen anderen Suchbegriff oder eine andere Kategorie.
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <strong>Gutes aus der Küche.</strong>
+                <p>Eine persönliche Sammlung, die mit jedem Rezept wächst.</p>
+            </div>
+            <a class="back-top" href="#top">Zurück nach oben ↑</a>
+        </div>
+    </footer>
+    <script>
+        const searchInput = document.getElementById('search'), categorySelect = document.getElementById('category'), cards = [...document.querySelectorAll('.recipe-card')], sections = [...document.querySelectorAll('.category-section')];
+        function filterRecipes() { const q = searchInput.value.trim().toLocaleLowerCase('de'), cat = categorySelect.value; let visible = 0; cards.forEach(card => { const show = (!q || card.dataset.search.includes(q)) && (!cat || card.dataset.category === cat); card.classList.toggle('hidden', !show); if (show) visible++ }); sections.forEach(section => { section.classList.toggle('hidden', ![...section.querySelectorAll('.recipe-card')].some(card => !card.classList.contains('hidden'))) }); document.getElementById('resultsCount').textContent = visible + (visible === 1 ? ' Rezept' : ' Rezepte'); document.getElementById('emptyState').style.display = visible ? 'none' : 'block' }
+        searchInput.addEventListener('input', filterRecipes); categorySelect.addEventListener('change', filterRecipes);
+    </script>
+</body>
+
+</html>
